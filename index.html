@@ -1,450 +1,2787 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Ashraf Ali Khan Royalpet | Industrial IoT, Automation &amp; Embedded Systems</title>
-  <meta name="description" content="Portfolio of Ashraf Ali Khan Royalpet, Customer Support Engineer specialising in industrial IoT, PLC automation, embedded systems and product validation. WorldSkills UK Industry 4.0 bronze medallist.">
-  <meta name="keywords" content="Ashraf Ali Khan Royalpet, Industrial IoT, Industry 4.0, Automation, Siemens PLC, TIA Portal, Insights Hub, Node-RED, Modbus, Embedded Systems, WorldSkills UK">
-
-  <!-- Favicons -->
-  <link href="assets/img/ok.jfif" rel="icon">
-  <link href="assets/img/ok.jfif" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: MyResume
-  * Template URL: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashraf Ali Khan Royalpet — Industrial IoT, Automation &amp; Embedded Systems</title>
+<meta name="description" content="Portfolio of Ashraf Ali Khan Royalpet, Customer Support Engineer working across industrial IoT, PLC automation and embedded systems. WorldSkills UK Industry 4.0 bronze medallist.">
+<meta name="theme-color" content="#060707">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23060707'/%3E%3Cpath d='M7 24 14.2 8h3.6L25 24h-3.9l-1.5-3.4h-7.2L10.9 24H7zm8-6.6h4.4l-2.2-5.2-2.2 5.2z' fill='%23C9F76F'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css" onerror="document.documentElement.classList.add('preview')">
+<style>
+html {background:#03060c radial-gradient(circle at 52% 42%,#071321,#03060c 65%,#010204) fixed}
+body {isolation:isolate}
+html body, body main#top, #top > section, #top .work-pin, #top .work-viewport, #top .work-track, #top .foot {background:transparent!important}
+#hud {position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;opacity:.45}
+#heroSignal {visibility:hidden}
+.no-js-file :is(#loader,.card-open,.cursor){display:none!important}
+.no-js-file * {cursor:auto}
+.no-js-file a {cursor:pointer}
+/* Only used when the portfolio stylesheet is unavailable. */
+html.preview {color:#edf6ff;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+.preview body {margin:0}
+.preview :is(.nav-toggle,.marquee,.work-meter,.skip:not(:focus),#heroSignal,.scope){display:none}
+.preview :is(.nav,.nav-links,.hero-actions,.hero-strip,.card-meta,.tags,.hero-eyebrow,.sec-head,.foot,.readouts){display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.preview .nav {justify-content:space-between;padding:18px 6vw;background:#040b14ce}
+.preview a {color:#a1edff;text-decoration:none}
+.preview a:hover {text-decoration:underline}
+.preview section {padding:8vh 7vw;border-bottom:1px solid #91e6ff38}
+.preview .hero {min-height:78vh;display:grid;align-content:space-between;gap:4rem}
+.preview h1,.preview h2 {line-height:1.02;letter-spacing:-.045em;margin:.45em 0;font-size:clamp(2rem,5vw,5rem)}
+.preview h1 {font-size:clamp(2.6rem,7vw,8rem)}
+.preview .hline,.preview .strip-item>* {display:block}
+.preview .serif {color:#94ecff;font:italic 1em Georgia,serif}
+.preview p {max-width:62ch}
+.preview .mono,.preview .tags {font:13px/1.6 monospace;color:#a6d7e7}
+.preview :is(.btn,button){display:inline-block;border:1px solid #80e6ff80;background:#06111d;color:white;padding:.65rem 1rem;border-radius:2rem}
+.preview .solid {background:#a4efff;color:#06101a}
+.preview :is(.work-track,.lab-grid,.hero-strip){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}
+.preview :is(article,.strip-item){background:#06101caa;padding:1.2rem;border:1px solid #a1edff38;border-radius:16px;margin:.5rem 0}
+.preview img {max-width:100%;height:auto}
+.preview .hero-portrait {max-width:320px}
+.preview .tags {list-style:none;padding:0}
+.preview .contact a {max-width:100%;box-sizing:border-box}
+#roleLine {display:grid;position:relative;white-space:normal;line-height:1.4}
+#roleLine .role-description {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#roleLine .role-visual,#roleLine::before {grid-area:1/1}
+#roleLine::before {content:"I'm an Embedded Systems Engineer";font-weight:700;visibility:hidden;padding-right:.35em}
+#typedRole {color:#a4efff}
+#typedRole::after {content:"";display:inline-block;width:.085em;height:1em;margin-left:.1em;vertical-align:-.12em;background:currentColor;animation:roleBlink 1s steps(1) infinite}
+@keyframes roleBlink {50% {opacity:0}}
+@media (prefers-reduced-motion:reduce) {#typedRole::after {display:none}}
+</style>
 </head>
+<body>
+<canvas id="hud" aria-hidden="true"></canvas>
+<script>
+document.addEventListener('error',function(event){
+  const img=event.target;
+  if(img instanceof HTMLImageElement && document.documentElement.classList.contains('preview')){
+    (img.closest('.hero-portrait') || img).hidden=true;
+  }
+}, true);
+</script>
 
-<body class="index-page">
+<!-- preloader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-top">
+    <span class="mono">Ashraf Ali Khan Royalpet</span>
+    <span class="mono">Portfolio — 2026</span>
+  </div>
+  <div class="loader-mid">
+    <span class="loader-word" id="loaderWord">Instrumentation</span>
+  </div>
+  <div class="loader-bot">
+    <div class="loader-meter"><i id="loaderBar"></i></div>
+    <span class="loader-count" id="loaderCount">000</span>
+  </div>
+</div>
 
-  <header id="header" class="header d-flex flex-column justify-content-center">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i><span>Home</span></a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i><span>About</span></a></li>
-        <li><a href="#skills"><i class="bi bi-tools navicon"></i><span>Technical Skills</span></a></li>
-        <li><a href="#edu"><i class="bi bi-file-earmark-text navicon"></i><span>Experience &amp; Education</span></a></li>
-        <li><a href="#projects"><i class="bi bi-cpu navicon"></i><span>Projects</span></a></li>
-        <li><a href="#test"><i class="bi bi-award navicon"></i><span>Achievements</span></a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span></a></li>
-      </ul>
-    </nav>
-  </header>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
 
-  <main class="main">
+<a class="skip" href="#work">Skip to work</a>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero section light-background">
-      <img src="assets/img/1.jpeg" alt="">
-      <div class="container" data-aos="zoom-out">
-        <div class="row justify-content-center">
-          <div class="col-lg-9">
-            <h2 role="heading" aria-level="1">Ashraf Ali Khan Royalpet</h2>
-            <p>I'm <span class="typed" data-typed-items="a Customer Support Engineer, an Industrial IoT Engineer, an Automation Engineer, an Embedded Systems Engineer">a Customer Support Engineer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
-            <p class="fs-5 mt-3">WorldSkills UK Industry 4.0 Bronze Medallist &bull; MSc Automotive Engineering</p>
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/ashraf-ali-khan-royalpet-29a5a6171/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-              <a href="https://github.com/ashrafalifire" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
-              <a href="mailto:ashrafalikhanr@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
-            </div>
-          </div>
+<header class="nav-shell" id="navShell">
+  <nav class="nav" aria-label="Primary">
+    <a class="nav-mark" href="#top" aria-label="Ashraf, back to top">
+      <span class="mark">A</span>
+      <span class="nav-name">Ashraf<em>.</em></span>
+    </a>
+    <span class="nav-div" aria-hidden="true"></span>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#journey">Journey</a>
+      <a href="#skills">Skills</a>
+      <a href="#lab">Lab</a>
+    </div>
+    <span class="nav-div" aria-hidden="true"></span>
+    <a class="nav-cta magnetic" href="#contact"><span>Get in touch</span><i aria-hidden="true">↗</i></a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas class="hero-signal" id="heroSignal" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">
+          <span class="dot" aria-hidden="true"></span>
+          <span class="mono">Engineering portfolio</span>
+          <span class="mono muted">West Midlands, UK</span>
+        </p>
+
+        <h1 class="hero-title">
+          <span class="hline"><span class="hword">Ashraf</span> <span class="hword">Ali</span></span>
+          <span class="hline"><span class="hword">Khan</span> <span class="hword serif">Royalpet</span></span>
+        </h1>
+
+        <p class="hero-role" id="roleLine">
+          <span class="role-description">I'm a Customer Support Engineer specialising in industrial IoT, automation and embedded systems.</span>
+          <span aria-hidden="true" class="role-visual"><span class="muted">I'm </span><b id="typedRole" data-typed-items="a Customer Support Engineer, an Industrial IoT Engineer, an Automation Engineer, an Embedded Systems Engineer">a Customer Support Engineer</b></span>
+          <!-- Retain the original hook for portfolio scripts. -->
+          <span id="roleText" hidden></span>
+        </p>
+
+        <p class="hero-sub">I connect factory equipment to the cloud, validate industrial telemetry hardware, and build the software that keeps connected machines honest.</p>
+
+        <div class="hero-actions">
+          <a class="btn solid magnetic" href="#work"><span>See the work</span><i aria-hidden="true">↓</i></a>
+          <a class="btn ghost magnetic" href="Ashraf-Royalpet-CV.pdf" download><span>Download CV</span><i aria-hidden="true">↗</i></a>
         </div>
       </div>
-    </section><!-- /Hero Section -->
 
-    <!-- About Section -->
-    <section id="about" class="about section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>About Me</h2>
-        <p>I'm an engineer working at the intersection of industrial automation, embedded systems and connected technologies. My experience spans automotive software development and hardware-in-the-loop testing, smart factory automation, industrial telemetry product validation and cloud-based IIoT integration. I enjoy turning real-world engineering problems into reliable, practical solutions.</p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4">
-            <img src="assets/img/3.jpeg" class="img-fluid" alt="Ashraf Ali Khan Royalpet">
-          </div>
-          <div class="col-lg-8 content">
-            <h2>Industrial IoT, Automation &amp; Embedded Systems</h2>
-            <p class="fst-italic py-3">Connecting machines, sensors and software to make industrial systems smarter and more reliable.</p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Based in:</strong> <span>West Midlands, United Kingdom</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Current role:</strong> <span>Customer Support Engineer</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Industry:</strong> <span>Industrial IoT &amp; Industry 4.0</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>MSc Automotive Engineering with Professional Placement</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Recognition:</strong> <span>WorldSkills UK Bronze Medallist, 2025</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span><a href="mailto:ashrafalikhanr@gmail.com">ashrafalikhanr@gmail.com</a></span></li>
-                </ul>
-              </div>
-            </div>
-            <p class="py-3">At PowTechnology, I validate connected telemetry devices, investigate technical faults and develop industrial data integrations. During my MSc placement at the Greater Birmingham and Solihull Institute of Technology, I programmed Siemens PLCs, integrated industrial sensors and supported manufacturing automation training. My earlier automotive background at Jasmin Infotech strengthened my experience in embedded software, diagnostics and functional testing.</p>
-          </div>
+      <div class="hero-portrait">
+        <div class="portrait-frame">
+          <img src="assets/img/portrait.webp" alt="Portrait of Ashraf Ali Khan Royalpet" width="1254" height="1254" id="heroImg">
+          <span class="portrait-tint" aria-hidden="true"></span>
         </div>
-      </div>
-    </section><!-- /About Section -->
-
-    <!-- Highlights Section -->
-    <section id="stats" class="stats section">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4 text-center">
-          <div class="col-lg-4 col-md-4 d-flex flex-column align-items-center">
-            <i class="bi bi-award"></i>
-            <div class="stats-item">
-              <h3 class="mt-3 mb-1">Bronze</h3>
-              <p>WorldSkills UK Industry 4.0, 2025</p>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-4 d-flex flex-column align-items-center">
-            <i class="bi bi-diagram-3"></i>
-            <div class="stats-item">
-              <span data-purecounter-start="0" data-purecounter-end="8" data-purecounter-duration="1" class="purecounter">8</span>
-              <p>Smart factory stations supported</p>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-4 d-flex flex-column align-items-center">
-            <i class="bi bi-mortarboard"></i>
-            <div class="stats-item">
-              <h3 class="mt-3 mb-1">MSc</h3>
-              <p>Automotive Engineering</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section><!-- /Highlights Section -->
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Technical Skills</h2>
-        <p>Hands-on engineering experience across field devices, industrial networks, control systems and cloud platforms.</p>
-      </div>
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4">
-          <div class="col-lg-6">
-            <div class="border rounded-3 p-4 h-100">
-              <h3 class="h5"><i class="bi bi-gear me-2"></i>Industrial Automation</h3>
-              <ul class="mb-0">
-                <li>Siemens S7-1500 PLCs, TIA Portal V18, Ladder Logic and Statement List</li>
-                <li>HMI, Festo CP Lab, CIROS and MES4</li>
-                <li>IO-Link, industrial sensors, conveyors and production sequences</li>
-                <li>OPC UA, Kepware and UaExpert</li>
-                <li>PLC programming and fault-finding training (City &amp; Guilds)</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="border rounded-3 p-4 h-100">
-              <h3 class="h5"><i class="bi bi-cloud me-2"></i>Industrial IoT &amp; Cloud Integration</h3>
-              <ul class="mb-0">
-                <li>Siemens Insights Hub: assets, aspects, dashboards and Visual Flow Creator</li>
-                <li>Node-RED, REST API integration and time-series data</li>
-                <li>Modbus RTU over RS485, pulse, 4–20 mA and 0–10 V signals</li>
-                <li>Industrial telemetry, remote monitoring and sensor integration</li>
-                <li>Energy monitoring and data visualisation</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="border rounded-3 p-4 h-100">
-              <h3 class="h5"><i class="bi bi-code-slash me-2"></i>Software &amp; Embedded Systems</h3>
-              <ul class="mb-0">
-                <li>Python, JavaScript, Embedded C and C++</li>
-                <li>Raspberry Pi, Arduino and ESP32</li>
-                <li>AUTOSAR diagnostics and automotive infotainment</li>
-                <li>MATLAB and Simulink (academic experience)</li>
-                <li>Git, web development and software debugging</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="border rounded-3 p-4 h-100">
-              <h3 class="h5"><i class="bi bi-clipboard-check me-2"></i>Testing &amp; Technical Support</h3>
-              <ul class="mb-0">
-                <li>Functional testing, firmware soak testing and fault reproduction</li>
-                <li>Hardware-in-the-loop validation and signal-generator test benches</li>
-                <li>Root-cause investigation, test documentation and customer support</li>
-                <li>Automotive software quality processes and debugging</li>
-                <li>Technical demonstrations, training and communication</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section><!-- /Skills Section -->
-
-    <!-- Experience and Education Section -->
-    <section id="edu" class="resume section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Experience &amp; Education</h2>
-        <p>From automotive embedded systems to industrial automation and connected products.</p>
-      </div>
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>MSc Automotive Engineering with Professional Placement</h4>
-              <h5>2024 – 2025</h5>
-              <p><em>Birmingham City University, Birmingham, United Kingdom</em></p>
-              <p>Postgraduate engineering studies complemented by an industrial automation placement in a smart factory learning environment.</p>
-            </div>
-            <div class="resume-item">
-              <h4>B.Tech Electronics &amp; Communication Engineering</h4>
-              <h5>2018 – 2022</h5>
-              <p><em>B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai, India</em></p>
-              <p>Foundation in electronics, communication systems, embedded technologies and engineering design.</p>
-            </div>
-            <h3 class="resume-title">Professional Development</h3>
-            <div class="resume-item">
-              <h4>PLC Programming &amp; Fault Finding</h4>
-              <p><em>City &amp; Guilds training</em></p>
-              <p>Practical PLC programming and industrial control fault-finding skills.</p>
-            </div>
-            <div class="resume-item">
-              <h4>Networking Fundamentals</h4>
-              <p><em>Ongoing self-study</em></p>
-              <p>Developing networking knowledge through CCNA learning resources and practical industrial connectivity work.</p>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Customer Support Engineer — Industrial IoT</h4>
-              <h5>July 2025 – Present</h5>
-              <p><em>PowTechnology, Tamworth, United Kingdom</em></p>
-              <ul>
-                <li>Perform functional testing of industrial telemetry products, firmware soak testing and validation of the MetronView IIoT platform.</li>
-                <li>Investigate device, sensor, data transmission and communication faults involving Modbus RTU, RS485, analogue and pulse inputs.</li>
-                <li>Develop Python and JavaScript workflows to integrate field-device data with Siemens Insights Hub.</li>
-                <li>Build industrial monitoring dashboards, analyse time-series data and support electricity consumption and cost monitoring.</li>
-                <li>Document test procedures and findings, provide technical support and contribute to technical training.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Placement Engineer &amp; Teaching Support — Smart Factory</h4>
-              <h5>February 2025 – June 2025</h5>
-              <p><em>Greater Birmingham and Solihull Institute of Technology (GBSIoT)</em></p>
-              <ul>
-                <li>Programmed Siemens S7-1500 PLCs using TIA Portal for conveyor sequences, object detection and part-transfer operations.</li>
-                <li>Integrated sensors, IO-Link devices and indicators, and supported HMI demonstrations across eight Festo CP Lab stations.</li>
-                <li>Investigated OPC UA connectivity between CIROS simulations and physical automation equipment using Kepware and UaExpert.</li>
-                <li>Worked with MES4 work orders, database workflows and practical industrial automation training.</li>
-                <li>Developed ASH, a voice- and gesture-controlled PLC demonstration with connectivity diagnostics.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>System Engineer — Automotive Embedded Systems</h4>
-              <h5>July 2022 – December 2023</h5>
-              <p><em>Jasmin Infotech, Chennai, India</em></p>
-              <ul>
-                <li>Developed and functionally tested background weather and emergency announcements within the DAB core layer for a Toyota automotive radio project.</li>
-                <li>Used a signal generator and hardware test bench to validate digital radio functionality.</li>
-                <li>Worked on AUTOSAR diagnostic functionality and port behaviour for a Scania truck project using a hardware-in-the-loop test bench.</li>
-                <li>Performed embedded software debugging, issue analysis and hardware validation using C and Python.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section><!-- /Experience and Education Section -->
-
-    <!-- Engineering Projects Section -->
-    <section id="projects" class="services section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Engineering Projects</h2>
-        <p>Selected examples of industrial IoT integration, automation and embedded product development.</p>
-      </div>
-      <div class="container">
-        <div class="row gy-4">
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <article class="border rounded-3 p-4 h-100">
-              <h3 class="h4"><i class="bi bi-mic me-2"></i>ASH — Intelligent PLC Control</h3>
-              <p class="text-muted small">GBSIoT &bull; Smart Factory Automation</p>
-              <p>Developed a Python and Node-RED solution that supports operation of Siemens PLC-controlled equipment through voice commands and hand gestures. Incorporated OPC UA monitoring and network reachability checks for diagnostics.</p>
-              <p class="mb-0"><strong>Technologies:</strong> Siemens PLC, Python, Node-RED, OPC UA</p>
-            </article>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <article class="border rounded-3 p-4 h-100">
-              <h3 class="h4"><i class="bi bi-cloud-arrow-up me-2"></i>Industrial Telemetry &amp; Cloud Integration</h3>
-              <p class="text-muted small">PowTechnology &bull; Industrial IoT</p>
-              <p>Developed API-based workflows for retrieving industrial telemetry readings, mapping sensor channels to asset variables and writing time-series data into Siemens Insights Hub for monitoring and analysis.</p>
-              <p class="mb-0"><strong>Technologies:</strong> MetronView API, Python, JavaScript, Insights Hub, Visual Flow Creator</p>
-            </article>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <article class="border rounded-3 p-4 h-100">
-              <h3 class="h4"><i class="bi bi-lightning-charge me-2"></i>Electrical Energy Monitoring</h3>
-              <p class="text-muted small">PowTechnology &bull; Industrial Energy Analytics</p>
-              <p>Investigated Modbus RTU communication and measurement faults on a Socomec DIRIS B30 meter. Developed an Insights Hub dashboard showing voltage, current, active power and historical trends, with estimated daily and weekly electricity costs calculated from cumulative energy and tariff data.</p>
-              <p class="mb-0"><strong>Technologies:</strong> Socomec DIRIS B30, RS485, Modbus, Siemens Insights Hub, JavaScript</p>
-            </article>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <article class="border rounded-3 p-4 h-100">
-              <h3 class="h4"><i class="bi bi-diagram-3 me-2"></i>Smart Factory Integration</h3>
-              <p class="text-muted small">GBSIoT &bull; Industry 4.0</p>
-              <p>Worked with Siemens PLC-controlled Festo CP Lab stations, IO-Link sensor integration, OPC UA communication, HMI demonstrations and MES4 production work orders to support a connected manufacturing environment.</p>
-              <p class="mb-0"><strong>Technologies:</strong> TIA Portal V18, Festo CP Lab, Kepware, UaExpert, CIROS, MES4</p>
-            </article>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <article class="border rounded-3 p-4 h-100">
-              <h3 class="h4"><i class="bi bi-cpu me-2"></i>ESP32 Environmental Monitor</h3>
-              <p class="text-muted small">Personal Project &bull; Embedded IoT</p>
-              <p>Built a connected environmental monitoring prototype using a DHT11 sensor and an OLED display to present temperature and humidity readings locally and through a Wi-Fi web interface.</p>
-              <p class="mb-0"><strong>Technologies:</strong> ESP32, DHT11, OLED, Wi-Fi</p>
-            </article>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <article class="border rounded-3 p-4 h-100">
-              <h3 class="h4"><i class="bi bi-broadcast me-2"></i>Automotive Digital Radio &amp; Diagnostics</h3>
-              <p class="text-muted small">Jasmin Infotech &bull; Automotive Embedded Systems</p>
-              <p>Contributed to automotive DAB radio functionality and validated announcement behaviour on a hardware test bench. Also worked on AUTOSAR diagnostic validation for commercial vehicle applications.</p>
-              <p class="mb-0"><strong>Technologies:</strong> Embedded C, DAB, AUTOSAR, HIL testing</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section><!-- /Engineering Projects Section -->
-
-    <!-- Achievements Section -->
-    <section id="test" class="resume section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Achievements &amp; Industry Engagement</h2>
-        <p>Sharing engineering knowledge and promoting the next generation of industrial technology professionals.</p>
-      </div>
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4">
-          <div class="col-lg-6">
-            <div class="resume-item">
-              <h4>WorldSkills UK — Industry 4.0 Bronze Medal</h4>
-              <h5>November 2025</h5>
-              <p>Earned a bronze medal at the WorldSkills UK Industry 4.0 National Finals, demonstrating practical skills in industrial automation and connected manufacturing.</p>
-            </div>
-            <div class="resume-item">
-              <h4>WorldSkills UK — Skills Champion</h4>
-              <h5>2026</h5>
-              <p>Supported WorldSkills UK engagement and delivered talks encouraging students to develop technical skills, explore engineering careers and participate in skills competitions.</p>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="resume-item">
-              <h4>Siemens Connected Curriculum</h4>
-              <h5>2025 – 2026</h5>
-              <p>Developed ASH during the GBSIoT placement; the project was selected for Siemens Connected Curriculum. Shared my placement experience as a case study participant at Siemens Transform 2026.</p>
-            </div>
-            <div class="resume-item">
-              <h4>Engineering Student Engagement — South &amp; City College Birmingham</h4>
-              <h5>December 2026</h5>
-              <p>Spoke to students about Industry 4.0, industrial automation, technical career opportunities and the value of practical engineering experience.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section><!-- /Achievements Section -->
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>Let's connect to discuss industrial technology, engineering projects and professional opportunities.</p>
-      </div>
-      <div class="container" data-aos="fade" data-aos-delay="100">
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4 col-md-6">
-            <div class="info-item d-flex">
-              <i class="bi bi-geo-alt flex-shrink-0"></i>
-              <div><h3>Location</h3><p>West Midlands, United Kingdom</p></div>
-            </div>
-            <div class="info-item d-flex mt-4">
-              <i class="bi bi-envelope flex-shrink-0"></i>
-              <div><h3>Email</h3><p><a href="mailto:ashrafalikhanr@gmail.com">ashrafalikhanr@gmail.com</a></p></div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6">
-            <div class="info-item d-flex">
-              <i class="bi bi-linkedin flex-shrink-0"></i>
-              <div><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/ashraf-ali-khan-royalpet-29a5a6171/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></p></div>
-            </div>
-            <div class="info-item d-flex mt-4">
-              <i class="bi bi-github flex-shrink-0"></i>
-              <div><h3>GitHub</h3><p><a href="https://github.com/ashrafalifire" target="_blank" rel="noopener noreferrer">Explore my repositories</a></p></div>
-            </div>
-          </div>
-          <div class="col-12 text-center mt-4">
-            <a class="btn btn-primary px-4 py-2" href="mailto:ashrafalikhanr@gmail.com"><i class="bi bi-envelope me-2"></i>Send an Email</a>
-          </div>
-        </div>
-      </div>
-    </section><!-- /Contact Section -->
-
-  </main>
-
-  <footer id="footer" class="footer position-relative light-background">
-    <div class="container">
-      <h3 class="sitename">Ashraf Ali Khan Royalpet</h3>
-      <p>Industrial IoT &bull; Automation &bull; Embedded Systems</p>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://www.linkedin.com/in/ashraf-ali-khan-royalpet-29a5a6171/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-        <a href="https://github.com/ashrafalifire" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
-        <a href="mailto:ashrafalikhanr@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
-      </div>
-      <div class="container">
-        <div class="copyright">
-          <span>&copy; <span id="copyright-year">2026</span></span> <strong class="px-1 sitename">Ashraf Ali Khan Royalpet</strong>
-        </div>
-        
+        <p class="portrait-cap mono">Customer Support Engineer · PowTechnology</p>
       </div>
     </div>
-  </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top"><i class="bi bi-arrow-up-short"></i></a>
+    <div class="hero-strip">
+      <div class="strip-item">
+        <span class="mono muted">Recognition</span>
+        <b>WorldSkills UK — Bronze</b>
+        <span class="mono">Industry 4.0 · 2025</span>
+      </div>
+      <div class="strip-item">
+        <span class="mono muted">Education</span>
+        <b>MSc Automotive Engineering</b>
+        <span class="mono">Birmingham City University</span>
+      </div>
+      <div class="strip-item">
+        <span class="mono muted">Currently</span>
+        <b>Industrial telemetry &amp; IIoT</b>
+        <span class="mono">PowTechnology · Tamworth</span>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about">
+        <span class="mono">Scroll</span>
+        <span class="cue-line" aria-hidden="true"><i></i></span>
+      </a>
+    </div>
+  </section>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-row" id="marqueeRow">
+      <span>Industrial IoT</span><em>—</em><span>PLC Automation</span><em>—</em><span>Embedded Systems</span><em>—</em><span>Telemetry</span><em>—</em><span>Energy Monitoring</span><em>—</em>
+      <span>Industrial IoT</span><em>—</em><span>PLC Automation</span><em>—</em><span>Embedded Systems</span><em>—</em><span>Telemetry</span><em>—</em><span>Energy Monitoring</span><em>—</em>
+    </div>
+  </div>
 
-  <!-- Vendor JS Files (existing repository assets) -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="shell">
+      <div class="sec-head">
+        <span class="mono sec-index">[ 01 ]</span>
+        <span class="mono sec-label">Approach</span>
+      </div>
 
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-  <script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
+      <p class="statement" id="statement">
+        I work where hardware meets software — Siemens PLCs on the factory floor, telemetry devices in the field, and the cloud systems that make their data worth reading. Automotive embedded work taught me to test what can fail. Industrial IoT taught me to trace it end to end.
+      </p>
 
+      <div class="about-grid">
+        <div class="about-body">
+          <p>At <strong>PowTechnology</strong> I validate connected telemetry products, reproduce sensor and communication faults, and build Python and JavaScript workflows that carry field data into Siemens Insights Hub.</p>
+          <p>During my MSc placement at <strong>GBSIoT</strong> I programmed Siemens S7-1500 PLCs in TIA Portal, integrated IO-Link sensors and supported automation training across eight Festo CP Lab stations. Before that, at <strong>Jasmin Infotech</strong>, I developed and tested DAB radio features and AUTOSAR diagnostics.</p>
+        </div>
+        <dl class="facts">
+          <div><dt class="mono">Based in</dt><dd>West Midlands, United Kingdom</dd></div>
+          <div><dt class="mono">Current role</dt><dd>Customer Support Engineer, PowTechnology</dd></div>
+          <div><dt class="mono">Degree</dt><dd>MSc Automotive Engineering with Professional Placement</dd></div>
+          <div><dt class="mono">Recognition</dt><dd>WorldSkills UK Bronze Medallist, 2025</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="work-pin" id="workPin">
+      <div class="work-head">
+        <div>
+          <div class="sec-head">
+            <span class="mono sec-index">[ 02 ]</span>
+            <span class="mono sec-label">Selected work</span>
+          </div>
+          <h2 class="work-title">Six systems, <span class="serif">start to finish.</span></h2>
+        </div>
+        <div class="work-meter">
+          <span class="mono" id="workCount">01 / 06</span>
+          <div class="meter-rail"><i id="workBar"></i></div>
+          <span class="mono muted drag-hint">Scroll to travel →</span>
+        </div>
+      </div>
+
+      <div class="work-viewport" id="workViewport">
+        <div class="work-track" id="workTrack">
+
+          <article class="card" data-index="0" tabindex="0" role="button" aria-label="Open case study: ASH, intelligent PLC control">
+            <div class="card-media">
+              <img src="assets/img/ash.jpg" alt="Industrial robot arm on an automated production line" loading="lazy">
+              <span class="card-open">Open case <i aria-hidden="true">↗</i></span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="mono">01</span><span class="mono">Smart factory automation</span><span class="mono">2025</span></div>
+              <h3>ASH — Intelligent PLC Control</h3>
+              <p>Voice and gesture control for Siemens PLC equipment, with OPC UA diagnostics underneath.</p>
+              <ul class="tags"><li>Siemens PLC</li><li>Python</li><li>Node-RED</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-index="1" tabindex="0" role="button" aria-label="Open case study: telemetry to cloud">
+            <div class="card-media">
+              <img src="assets/img/telemetry.jpg" alt="Network cabling in an industrial communications rack" loading="lazy">
+              <span class="card-open">Open case <i aria-hidden="true">↗</i></span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="mono">02</span><span class="mono">Industrial IoT</span><span class="mono">2026</span></div>
+              <h3>Telemetry to Cloud</h3>
+              <p>API workflows that map field sensor channels into Siemens Insights Hub, reading by reading.</p>
+              <ul class="tags"><li>REST API</li><li>Python</li><li>Insights Hub</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-index="2" tabindex="0" role="button" aria-label="Open case study: electrical energy monitoring">
+            <div class="card-media">
+              <img src="assets/img/energy.jpg" alt="Industrial controller rack with status indicators" loading="lazy">
+              <span class="card-open">Open case <i aria-hidden="true">↗</i></span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="mono">03</span><span class="mono">Energy analytics</span><span class="mono">2026</span></div>
+              <h3>Electrical Energy Monitoring</h3>
+              <p>Modbus fault investigation on a Socomec meter, plus a dashboard with real cost estimates.</p>
+              <ul class="tags"><li>Modbus RTU</li><li>RS485</li><li>Insights Hub</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-index="3" tabindex="0" role="button" aria-label="Open case study: smart factory integration">
+            <div class="card-media">
+              <img src="assets/img/factory.jpg" alt="Automated production equipment in a smart factory" loading="lazy">
+              <span class="card-open">Open case <i aria-hidden="true">↗</i></span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="mono">04</span><span class="mono">Industry 4.0</span><span class="mono">2025</span></div>
+              <h3>Smart Factory Integration</h3>
+              <p>Eight Festo CP Lab stations, IO-Link sensing, and OPC UA links between simulation and steel.</p>
+              <ul class="tags"><li>TIA Portal V18</li><li>Festo CP Lab</li><li>MES4</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-index="4" tabindex="0" role="button" aria-label="Open case study: automotive digital radio and diagnostics">
+            <div class="card-media">
+              <img src="assets/img/radio.jpg" alt="Car infotainment display showing a radio signal" loading="lazy">
+              <span class="card-open">Open case <i aria-hidden="true">↗</i></span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="mono">05</span><span class="mono">Automotive embedded</span><span class="mono">2023</span></div>
+              <h3>Digital Radio &amp; Diagnostics</h3>
+              <p>DAB background announcements for a Toyota radio, and AUTOSAR validation on a HIL bench.</p>
+              <ul class="tags"><li>Embedded C</li><li>DAB</li><li>AUTOSAR</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-index="5" tabindex="0" role="button" aria-label="Open case study: ESP32 environmental monitor">
+            <div class="card-media">
+              <img src="assets/img/embedded.jpg" alt="Connected device hardware and cabling" loading="lazy">
+              <span class="card-open">Open case <i aria-hidden="true">↗</i></span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="mono">06</span><span class="mono">Personal project</span><span class="mono">2024</span></div>
+              <h3>ESP32 Climate Sensor</h3>
+              <p>One DHT11 feeding a local OLED display and a browser over Wi-Fi, at the same time.</p>
+              <ul class="tags"><li>ESP32</li><li>DHT11</li><li>Wi-Fi</li></ul>
+            </div>
+          </article>
+
+          <div class="work-end">
+            <p class="mono">End of selected work</p>
+            <p>More detail on request — including test documentation and fault reports from PowTechnology and GBSIoT.</p>
+            <a class="btn ghost magnetic" href="mailto:ashrafalikhanr@gmail.com"><span>Ask about a project</span><i aria-hidden="true">↗</i></a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="journey section" id="journey">
+    <div class="shell">
+      <div class="sec-head">
+        <span class="mono sec-index">[ 03 ]</span>
+        <span class="mono sec-label">Journey</span>
+      </div>
+      <h2 class="sec-title">Chennai to the <span class="serif">West Midlands.</span></h2>
+
+      <div class="timeline" id="timeline">
+        <span class="tl-rail" aria-hidden="true"><i id="tlFill"></i></span>
+
+        <article class="tl-item">
+          <span class="tl-year mono">2018 — 2022</span>
+          <div>
+            <h3>Electronics foundations</h3>
+            <p class="tl-org">B.S. Abdur Rahman Crescent Institute of Science and Technology · Chennai</p>
+            <p>B.Tech in Electronics and Communication Engineering. Embedded devices, communication systems and the first reasons to trust a multimeter over an opinion.</p>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <span class="tl-year mono">2022 — 2023</span>
+          <div>
+            <h3>Inside the vehicle</h3>
+            <p class="tl-org">Jasmin Infotech · System Engineer, Automotive Embedded</p>
+            <p>Developed and functionally tested background weather and emergency announcements in the DAB core layer for a Toyota radio project. Validated AUTOSAR diagnostics and port behaviour for a Scania truck on a hardware-in-the-loop bench.</p>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <span class="tl-year mono">2024 — 2025</span>
+          <div>
+            <h3>Postgraduate engineering</h3>
+            <p class="tl-org">Birmingham City University · MSc Automotive Engineering</p>
+            <p>MSc with professional placement, joining postgraduate study to hands-on industrial automation work in a smart factory learning environment.</p>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <span class="tl-year mono">Feb — Jun 2025</span>
+          <div>
+            <h3>On the factory floor</h3>
+            <p class="tl-org">GBSIoT · Placement Engineer &amp; Teaching Support</p>
+            <p>Programmed Siemens S7-1500 PLCs for conveyor sequences, object detection and part transfer. Integrated IO-Link devices, traced OPC UA connectivity through Kepware and UaExpert, and built ASH — a voice- and gesture-controlled PLC demonstration.</p>
+          </div>
+        </article>
+
+        <article class="tl-item">
+          <span class="tl-year mono">Jul 2025 — now</span>
+          <div>
+            <h3>Connected industries</h3>
+            <p class="tl-org">PowTechnology · Customer Support Engineer, Industrial IoT</p>
+            <p>Functional and firmware soak testing of telemetry products, investigation of Modbus RTU, RS485, analogue and pulse input faults, and Python and JavaScript integrations into Siemens Insights Hub.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="shell">
+      <div class="sec-head">
+        <span class="mono sec-index">[ 04 ]</span>
+        <span class="mono sec-label">Capability</span>
+      </div>
+      <div class="skills-grid">
+        <div class="skills-intro">
+          <h2 class="sec-title">The stack, <span class="serif">layer by layer.</span></h2>
+          <p class="lede">From a 4–20&nbsp;mA loop in a plant room to a time-series dashboard in the cloud. Open a row for the detail.</p>
+        </div>
+
+        <div class="acc" id="acc">
+          <div class="acc-item">
+            <h3><button class="acc-btn" aria-expanded="false">
+              <span class="mono acc-num">01</span>
+              <span class="acc-name">Industrial Automation</span>
+              <span class="acc-icon" aria-hidden="true"></span>
+            </button></h3>
+            <div class="acc-panel"><ul>
+              <li>Siemens S7-1500 PLCs, TIA Portal V18, Ladder Logic and Statement List</li>
+              <li>HMI, Festo CP Lab, CIROS and MES4</li>
+              <li>IO-Link, industrial sensors, conveyors and production sequences</li>
+              <li>OPC UA, Kepware and UaExpert</li>
+              <li>PLC programming and fault-finding training (City &amp; Guilds)</li>
+            </ul></div>
+          </div>
+
+          <div class="acc-item">
+            <h3><button class="acc-btn" aria-expanded="false">
+              <span class="mono acc-num">02</span>
+              <span class="acc-name">Industrial IoT &amp; Cloud</span>
+              <span class="acc-icon" aria-hidden="true"></span>
+            </button></h3>
+            <div class="acc-panel"><ul>
+              <li>Siemens Insights Hub: assets, aspects, dashboards and Visual Flow Creator</li>
+              <li>Node-RED, REST API integration and time-series data</li>
+              <li>Modbus RTU over RS485, pulse, 4–20 mA and 0–10 V signals</li>
+              <li>Industrial telemetry, remote monitoring and sensor integration</li>
+              <li>Energy monitoring and data visualisation</li>
+            </ul></div>
+          </div>
+
+          <div class="acc-item">
+            <h3><button class="acc-btn" aria-expanded="false">
+              <span class="mono acc-num">03</span>
+              <span class="acc-name">Software &amp; Embedded</span>
+              <span class="acc-icon" aria-hidden="true"></span>
+            </button></h3>
+            <div class="acc-panel"><ul>
+              <li>Python, JavaScript, Embedded C and C++</li>
+              <li>Raspberry Pi, Arduino and ESP32</li>
+              <li>AUTOSAR diagnostics and automotive infotainment</li>
+              <li>MATLAB and Simulink (academic experience)</li>
+              <li>Git, web development and software debugging</li>
+            </ul></div>
+          </div>
+
+          <div class="acc-item">
+            <h3><button class="acc-btn" aria-expanded="false">
+              <span class="mono acc-num">04</span>
+              <span class="acc-name">Testing &amp; Technical Support</span>
+              <span class="acc-icon" aria-hidden="true"></span>
+            </button></h3>
+            <div class="acc-panel"><ul>
+              <li>Functional testing, firmware soak testing and fault reproduction</li>
+              <li>Hardware-in-the-loop validation and signal-generator test benches</li>
+              <li>Root-cause investigation, test documentation and customer support</li>
+              <li>Automotive software quality processes and debugging</li>
+              <li>Technical demonstrations, training and communication</li>
+            </ul></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAB -->
+  <section class="lab section" id="lab">
+    <div class="shell">
+      <div class="sec-head">
+        <span class="mono sec-index">[ 05 ]</span>
+        <span class="mono sec-label">Live instrument · simulated</span>
+      </div>
+
+      <div class="lab-head">
+        <h2 class="sec-title">A small model of the <span class="serif">real thing.</span></h2>
+        <p class="lede">Start the conveyor, trip the sensor, drag the load. The trace and the numbers respond. Nothing here is connected to plant equipment.</p>
+      </div>
+
+      <div class="lab-grid">
+        <article class="panel conveyor-panel">
+          <div class="panel-top">
+            <h3>Conveyor control</h3>
+            <span class="status-pill" id="beltStatus">IDLE</span>
+          </div>
+          <div class="belt" id="belt">
+            <span class="belt-surface" aria-hidden="true"></span>
+            <span class="belt-box" id="beltBox" aria-hidden="true"></span>
+            <span class="belt-sensor" id="beltSensor" aria-hidden="true"></span>
+            <span class="belt-label mono">Sensor</span>
+          </div>
+          <div class="panel-readout">
+            <span class="mono" id="beltText" role="status">Stopped · Parts transferred: 0</span>
+          </div>
+          <div class="panel-actions">
+            <button class="btn solid sm" id="startBtn">Start</button>
+            <button class="btn ghost sm" id="stopBtn" disabled>Stop</button>
+            <button class="btn ghost sm" id="faultBtn">Trip sensor</button>
+          </div>
+        </article>
+
+        <article class="panel energy-panel">
+          <div class="panel-top">
+            <h3>Energy monitor</h3>
+            <span class="mono muted">230 V · PF 1.0</span>
+          </div>
+          <canvas class="scope" id="scope" aria-hidden="true"></canvas>
+          <label class="slider-row" for="loadInput">
+            <span class="mono">Line current</span>
+            <output id="loadOut" class="mono">12 A</output>
+          </label>
+          <input type="range" id="loadInput" min="1" max="25" step="1" value="12">
+          <div class="readouts">
+            <div><span class="mono">Power</span><b id="outPower">2.76 kW</b></div>
+            <div><span class="mono">8 h energy</span><b id="outEnergy">22.1 kWh</b></div>
+            <div><span class="mono">8 h cost</span><b id="outCost">£5.74</b></div>
+          </div>
+          <p class="panel-note mono">Example tariff £0.26/kWh at constant single-phase load.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECOGNITION -->
+  <section class="recognition section" id="recognition">
+    <div class="shell">
+      <div class="sec-head">
+        <span class="mono sec-index">[ 06 ]</span>
+        <span class="mono sec-label">Recognition</span>
+      </div>
+      <h2 class="sec-title">Beyond <span class="serif">the bench.</span></h2>
+
+      <ul class="awards">
+        <li>
+          <span class="mono award-year">2025</span>
+          <div><h3>WorldSkills UK — Bronze</h3><p>Industry 4.0 National Finals. Practical industrial automation and connected manufacturing, judged under competition conditions.</p></div>
+          <span class="award-arrow" aria-hidden="true">↗</span>
+        </li>
+        <li>
+          <span class="mono award-year">2025 — 2026</span>
+          <div><h3>Siemens Connected Curriculum</h3><p>ASH was selected for the Connected Curriculum. Shared my placement experience as a case study participant at Siemens Transform 2026.</p></div>
+          <span class="award-arrow" aria-hidden="true">↗</span>
+        </li>
+        <li>
+          <span class="mono award-year">2026</span>
+          <div><h3>WorldSkills UK Skills Champion</h3><p>Encouraging students to build technical skills, explore engineering careers and enter skills competitions.</p></div>
+          <span class="award-arrow" aria-hidden="true">↗</span>
+        </li>
+        <li>
+          <span class="mono award-year">Dec 2026</span>
+          <div><h3>South &amp; City College Birmingham</h3><p>Spoke to engineering students about Industry 4.0, automation careers and the value of practical experience.</p></div>
+          <span class="award-arrow" aria-hidden="true">↗</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-marquee" aria-hidden="true">
+      <div class="contact-row" id="contactRow">
+        <span>Let's build something</span><span class="serif">that works</span><span class="star">✳</span>
+        <span>Let's build something</span><span class="serif">that works</span><span class="star">✳</span>
+      </div>
+    </div>
+
+    <div class="shell contact-body">
+      <div class="sec-head">
+        <span class="mono sec-index">[ 07 ]</span>
+        <span class="mono sec-label">Contact</span>
+      </div>
+
+      <p class="lede contact-lede">Open to conversations about industrial technology, engineering projects, and roles where hardware meets software.</p>
+
+      <div class="contact-actions">
+        <a class="btn solid lg magnetic" href="mailto:ashrafalikhanr@gmail.com"><span>ashrafalikhanr@gmail.com</span><i aria-hidden="true">↗</i></a>
+        <button class="btn ghost lg magnetic" id="copyBtn" data-email="ashrafalikhanr@gmail.com"><span>Copy email</span><i aria-hidden="true">⧉</i></button>
+      </div>
+
+      <div class="contact-grid">
+        <a href="https://www.linkedin.com/in/ashraf-ali-khan-royalpet-29a5a6171/" target="_blank" rel="noopener"><span class="mono">LinkedIn</span><b>ashraf-ali-khan-royalpet</b><i aria-hidden="true">↗</i></a>
+        <a href="https://github.com/ashrafalifire" target="_blank" rel="noopener"><span class="mono">GitHub</span><b>ashrafalifire</b><i aria-hidden="true">↗</i></a>
+        <a href="Ashraf-Royalpet-CV.pdf" download><span class="mono">Curriculum vitae</span><b>Download PDF</b><i aria-hidden="true">↓</i></a>
+        <div><span class="mono">Location</span><b>West Midlands, UK</b><i aria-hidden="true">·</i><span class="mono" id="localTime">—</span></div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div class="shell foot-inner">
+        <span class="foot-name">Ashraf Ali Khan Royalpet<em>.</em></span>
+        <span class="mono">Industrial IoT · Automation · Embedded Systems</span>
+        <span class="mono">© <span id="year">2026</span></span>
+      </div>
+    </footer>
+  </section>
+
+</main>
+
+<dialog class="case" id="caseDialog" aria-labelledby="caseTitle">
+  <div class="case-inner">
+    <button class="case-close" id="caseClose" aria-label="Close case study">✕</button>
+    <div class="case-media"><img id="caseImg" src="assets/img/ash.jpg" alt=""><span class="mono" id="caseContext"></span></div>
+    <div class="case-body">
+      <span class="mono" id="caseIndex">Case 01</span>
+      <h2 id="caseTitle">Project</h2>
+      <p class="case-q" id="caseQ"></p>
+      <div class="case-cols">
+        <div><span class="mono">What I did</span><p id="caseDid"></p></div>
+        <div><span class="mono">Outcome</span><p id="caseOut"></p></div>
+      </div>
+      <ul class="tags" id="caseTags"></ul>
+      <div class="case-nav">
+        <button class="btn ghost sm" id="casePrev">← Previous</button>
+        <span class="mono" id="caseCount">01 / 06</span>
+        <button class="btn solid sm" id="caseNext">Next →</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var canvas = document.getElementById('hud');
+  if (!canvas) return;
+  var ctx = canvas.getContext('2d', { alpha: true });
+  if (!ctx) return;
+
+  var W = 0, H = 0, DPR = 1, U = 1;
+  var speed = 1;
+  try {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) speed = 0.4;
+  } catch (e) {}
+
+  var C = {
+    cyan:     '#5fe4ff',
+    cyanSoft: '#28b8e8',
+    ice:      '#e8fbff',
+    white:    '#ffffff',
+    gold:     '#ffb347',
+    amber:    '#ffd166',
+    orange:   '#ff7a1a',
+    red:      '#ff4b3e'
+  };
+
+  var ARM_CYCLE = 8.4;
+  var ROBOT_PERIOD = 13.0;
+  var VALIDATION_PASSES = 10;
+
+  /* ------------------------------------------------------------------ */
+  /*  Layout & geometry                                                  */
+  /* ------------------------------------------------------------------ */
+
+  var L = {};
+  var bgStars = [];
+  var cityLights = [];
+  var globeDots = [];
+  var coreSparks = [];
+  var orbitNodes = [];
+  var hexList = [];
+  var ribbonPoints = [];
+
+  /* Hollow geometric block stencil contours for A S H R A F */
+  var LETTER_SHAPES = {
+    A: [
+      [
+        [0.04, 1.00], [0.04, 0.28], [0.16, 0.14], [0.28, 0.02],
+        [0.36, 0.00], [0.64, 0.00], [0.72, 0.02], [0.84, 0.14],
+        [0.96, 0.28], [0.96, 1.00],
+        [0.82, 1.00], [0.82, 0.64], [0.18, 0.64], [0.18, 1.00]
+      ],
+      [
+        [0.18, 0.50], [0.18, 0.30], [0.30, 0.14], [0.70, 0.14],
+        [0.82, 0.30], [0.82, 0.50]
+      ]
+    ],
+    S: [
+      [
+        [0.08, 0.18], [0.20, 0.04], [0.32, 0.00], [0.74, 0.00],
+        [0.86, 0.04], [0.96, 0.18], [0.96, 0.36],
+        [0.82, 0.36], [0.82, 0.22], [0.74, 0.14], [0.26, 0.14],
+        [0.18, 0.22], [0.18, 0.36], [0.26, 0.44], [0.74, 0.44],
+        [0.86, 0.52], [0.96, 0.64], [0.96, 0.84],
+        [0.86, 0.96], [0.74, 1.00], [0.26, 1.00], [0.14, 0.96],
+        [0.04, 0.84], [0.04, 0.64],
+        [0.18, 0.64], [0.18, 0.78], [0.26, 0.86], [0.74, 0.86],
+        [0.82, 0.78], [0.82, 0.64], [0.74, 0.56], [0.26, 0.56],
+        [0.14, 0.48], [0.04, 0.36], [0.04, 0.18]
+      ]
+    ],
+    H: [
+      [
+        [0.04, 0.00], [0.18, 0.00], [0.18, 0.44], [0.82, 0.44],
+        [0.82, 0.00], [0.96, 0.00], [0.96, 1.00],
+        [0.82, 1.00], [0.82, 0.56], [0.18, 0.56], [0.18, 1.00],
+        [0.04, 1.00]
+      ]
+    ],
+    R: [
+      [
+        [0.04, 1.00], [0.04, 0.00], [0.72, 0.00], [0.88, 0.12],
+        [0.88, 0.42], [0.82, 0.52], [0.96, 1.00],
+        [0.80, 1.00], [0.68, 0.58], [0.18, 0.58], [0.18, 1.00]
+      ],
+      [
+        [0.18, 0.14], [0.68, 0.14], [0.74, 0.20],
+        [0.74, 0.40], [0.68, 0.46], [0.18, 0.46]
+      ]
+    ],
+    F: [
+      [
+        [0.04, 1.00], [0.04, 0.00], [0.92, 0.00], [0.92, 0.14],
+        [0.18, 0.14], [0.18, 0.44], [0.78, 0.44], [0.78, 0.58],
+        [0.18, 0.58], [0.18, 1.00]
+      ]
+    ]
+  };
+
+  function clamp(v, a, b) { return v < a ? a : (v > b ? b : v); }
+  function lerp(a, b, t) { return a + (b - a) * t; }
+  function smoothstep(a, b, x) {
+    if (b <= a) return x >= b ? 1 : 0;
+    var t = clamp((x - a) / (b - a), 0, 1);
+    return t * t * (3 - 2 * t);
+  }
+  function easeInOutCubic(k) {
+    k = clamp(k, 0, 1);
+    return k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+  }
+  function finiteNum(v) { return typeof v === 'number' && isFinite(v); }
+
+  function buildLayout() {
+    var compact = W < 860;
+    U = Math.min(W, H);
+    L.compact = compact;
+
+    /* ---- Industrial robotic arm ---- */
+    var armS = compact ? Math.min(W * 0.42, H * 0.55) : Math.min(W * 0.34, H * 0.62);
+    L.armS = armS;
+    L.armBaseX = W * (compact ? 0.20 : 0.145);
+    L.armBaseY = H * (compact ? 0.83 : 0.855);
+    L.armPivotX = L.armBaseX;
+    L.armPivotY = L.armBaseY - armS * 0.15;
+
+    L.armL1 = armS * 0.38;
+    L.armL2 = armS * 0.35;
+    L.gripLen = armS * 0.10;
+    L.cubeSize = armS * 0.085;
+    L.cubeStackStepArm = L.cubeSize * 0.96;
+
+    L.tableY = L.armBaseY - armS * 0.26;
+    L.pickX = L.armPivotX + armS * 0.50;
+    L.pickY = L.tableY;
+    L.placeX = L.armPivotX + armS * 0.26;
+    L.placeY = L.tableY;
+    L.lift = armS * 0.19;
+    L.homeX = L.armPivotX + armS * 0.38;
+    L.homeY = L.armPivotY - armS * 0.31;
+
+    /* ---- Retro robot ---- */
+    var robotH = compact ? Math.min(W * 0.19, H * 0.19) : Math.min(W * 0.135, H * 0.22);
+    L.robotH = robotH;
+    L.robotGroundY = L.armBaseY;
+    L.robotCubeSize = robotH * 0.165;
+    L.robotStackStep = L.robotCubeSize * 0.96;
+    L.robotPedH = robotH * 0.25;
+    L.robotPadLocalX = 0.395;
+    L.robotPadCubeOffset = L.robotPedH + L.robotCubeSize * 0.5;
+
+    var trackMin = W * (compact ? 0.60 : 0.71);
+    var trackMax = W * (compact ? 0.85 : 0.86);
+    L.robotTrackMin = trackMin;
+    L.robotTrackMax = Math.max(trackMin + W * 0.09, trackMax);
+
+    L.padLeftX = L.robotTrackMin - robotH * L.robotPadLocalX;
+    L.padRightX = L.robotTrackMax + robotH * L.robotPadLocalX;
+
+    if (L.padLeftX < W * 0.03) {
+      var shiftL = W * 0.03 - L.padLeftX;
+      L.padLeftX += shiftL;
+      L.robotTrackMin += shiftL;
+    }
+    if (L.padRightX > W * 0.97) {
+      var shiftR = L.padRightX - W * 0.97;
+      L.padRightX -= shiftR;
+      L.robotTrackMax -= shiftR;
+    }
+
+    /* ---- Central JARVIS core ---- */
+    L.coreX = W * (compact ? 0.50 : 0.52);
+    L.coreY = H * (compact ? 0.43 : 0.42);
+    L.coreR = Math.min(W, H) * (compact ? 0.125 : 0.125);
+
+    /* ---- ASHRAF word position ---- */
+    L.wordY = H * (compact ? 0.055 : 0.062);
+  }
+
+  function buildGeometry() {
+    bgStars.length = 0;
+    cityLights.length = 0;
+    globeDots.length = 0;
+    coreSparks.length = 0;
+    orbitNodes.length = 0;
+    hexList.length = 0;
+    ribbonPoints.length = 0;
+
+    var starCount = Math.round(Math.min(180, (W * H) / 12000));
+    for (var i = 0; i < starCount; i++) {
+      bgStars.push({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        r: Math.random() * 1.3 + 0.4,
+        p: Math.random() * Math.PI * 2,
+        s: Math.random() * 1.2 + 0.4,
+        c: Math.random() > 0.72 ? C.gold : C.cyan
+      });
+    }
+
+    var lightCount = Math.round(Math.min(90, W / 16));
+    for (var j = 0; j < lightCount; j++) {
+      var side = j % 2 === 0 ? -1 : 1;
+      var depth = Math.random();
+      cityLights.push({
+        x: W * 0.5 + side * (U * 0.08 + depth * W * 0.44),
+        y: H * (0.68 + depth * 0.20),
+        len: U * (0.02 + Math.random() * 0.06),
+        a: 0.08 + Math.random() * 0.26,
+        c: Math.random() > 0.6 ? C.gold : C.cyan,
+        p: Math.random() * Math.PI * 2
+      });
+    }
+
+    for (var g = 0; g < 320; g++) {
+      var lat = (Math.random() - 0.5) * Math.PI * 0.88;
+      var lon = Math.random() * Math.PI * 2;
+      var landMask =
+        Math.sin(lon * 2.1 + lat * 3.4) +
+        Math.cos(lon * 1.3 - lat * 2.1) +
+        Math.sin(lat * 4.2 + lon * 0.7);
+      if (landMask > 0.55) {
+        globeDots.push({
+          lat: lat,
+          lon: lon,
+          r: Math.random() * 1.25 + 0.55,
+          a: 0.35 + Math.random() * 0.5
+        });
+      }
+    }
+
+    for (var s = 0; s < 42; s++) {
+      coreSparks.push({
+        ang: Math.random() * Math.PI * 2,
+        rad: 0.34 + Math.random() * 0.66,
+        sp: (Math.random() - 0.5) * 1.0,
+        size: Math.random() * 1.6 + 0.55,
+        p: Math.random() * Math.PI * 2
+      });
+    }
+
+    for (var o = 0; o < 6; o++) {
+      orbitNodes.push({
+        baseAng: (o / 6) * Math.PI * 2,
+        rad: 1.38,
+        sp: 0.16 + (o % 2) * 0.06
+      });
+    }
+
+    hexList = [
+      { nx: 0.08, ny: 0.72, r: 15, a: 0.18 },
+      { nx: 0.13, ny: 0.77, r: 11, a: 0.14 },
+      { nx: 0.90, ny: 0.42, r: 13, a: 0.16 },
+      { nx: 0.94, ny: 0.48, r: 9, a: 0.12 }
+    ];
+
+    ribbonPoints = [
+      [
+        { x: -0.05 * W, y: 0.16 * H },
+        { x: 0.28 * W, y: 0.08 * H },
+        { x: 0.56 * W, y: 0.34 * H },
+        { x: 0.78 * W, y: 0.72 * H },
+        { x: 1.04 * W, y: 0.90 * H }
+      ],
+      [
+        { x: 0.04 * W, y: 0.84 * H },
+        { x: 0.24 * W, y: 0.66 * H },
+        { x: 0.44 * W, y: 0.46 * H },
+        { x: 0.68 * W, y: 0.24 * H },
+        { x: 0.96 * W, y: 0.08 * H }
+      ],
+      [
+        { x: 0.16 * W, y: -0.04 * H },
+        { x: 0.32 * W, y: 0.28 * H },
+        { x: 0.50 * W, y: 0.54 * H },
+        { x: 0.60 * W, y: 0.82 * H },
+        { x: 0.42 * W, y: 1.02 * H }
+      ]
+    ];
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Drawing primitives                                                 */
+  /* ------------------------------------------------------------------ */
+
+  function dot(x, y, r, a, color) {
+    if (a <= 0.002 || r <= 0 || !finiteNum(x) || !finiteNum(y)) return;
+    ctx.globalAlpha = a > 1 ? 1 : a;
+    ctx.fillStyle = color || C.cyan;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, 6.283185307179586);
+    ctx.fill();
+  }
+
+  function dotLine(x1, y1, x2, y2, spacing, radius, alpha, color) {
+    var dx = x2 - x1, dy = y2 - y1;
+    var len = Math.hypot(dx, dy);
+    if (!finiteNum(len) || len < 0.01) return;
+    if (spacing <= 0.1) spacing = 1;
+    var n = Math.max(1, Math.round(len / spacing));
+    var sx = dx / n, sy = dy / n;
+    for (var i = 0; i <= n; i++) {
+      dot(x1 + sx * i, y1 + sy * i, radius, alpha, color);
+    }
+  }
+
+  function dotRing(cx, cy, r, count, phase, radius, alpha, color) {
+    if (r <= 0.2 || !finiteNum(cx) || !finiteNum(cy)) return;
+    for (var i = 0; i < count; i++) {
+      var a = phase + (i / count) * Math.PI * 2;
+      dot(cx + Math.cos(a) * r, cy + Math.sin(a) * r, radius, alpha, color);
+    }
+  }
+
+  function roundRectPath(x, y, w, h, r) {
+    if (w < 0) { x += w; w = -w; }
+    if (h < 0) { y += h; h = -h; }
+    r = Math.min(r, w * 0.5, h * 0.5);
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+
+  function drawBracket(x, y, size, corner, color, alpha) {
+    if (!finiteNum(x) || !finiteNum(y)) return;
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 1.2;
+    ctx.beginPath();
+    var sx = (corner === 0 || corner === 3) ? 1 : -1;
+    var sy = (corner === 0 || corner === 1) ? 1 : -1;
+    ctx.moveTo(x + sx * size, y);
+    ctx.lineTo(x, y);
+    ctx.lineTo(x, y + sy * size);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  function hexPath(cx, cy, r) {
+    ctx.beginPath();
+    for (var i = 0; i < 6; i++) {
+      var a = (Math.PI / 3) * i - Math.PI / 6;
+      var px = cx + Math.cos(a) * r;
+      var py = cy + Math.sin(a) * r;
+      if (i === 0) ctx.moveTo(px, py);
+      else ctx.lineTo(px, py);
+    }
+    ctx.closePath();
+  }
+
+  function sampleCatmullRom(pts, t) {
+    var n = pts.length - 1;
+    var scaled = t * n;
+    var i = Math.floor(scaled);
+    if (i >= n) i = n - 1;
+    if (i < 0) i = 0;
+    var f = scaled - i;
+    var p0 = pts[Math.max(0, i - 1)];
+    var p1 = pts[i];
+    var p2 = pts[Math.min(n, i + 1)];
+    var p3 = pts[Math.min(n, i + 2)];
+    var t2 = f * f, t3 = t2 * f;
+    var x = 0.5 * (
+      (2 * p1.x) + (-p0.x + p2.x) * f +
+      (2 * p0.x - 5 * p1.x + 4 * p2.x - p3.x) * t2 +
+      (-p0.x + 3 * p1.x - 3 * p2.x + p3.x) * t3
+    );
+    var y = 0.5 * (
+      (2 * p1.y) + (-p0.y + p2.y) * f +
+      (2 * p0.y - 5 * p1.y + 4 * p2.y - p3.y) * t2 +
+      (-p0.y + 3 * p1.y - 3 * p2.y + p3.y) * t3
+    );
+    return { x: x, y: y };
+  }
+
+  /* True capsule segment path */
+  function capsulePath(x1, y1, x2, y2, hw) {
+    var dx = x2 - x1, dy = y2 - y1;
+    var len = Math.hypot(dx, dy);
+    if (len < 0.001) return false;
+    var ang = Math.atan2(dy, dx);
+    var nx = -Math.sin(ang), ny = Math.cos(ang);
+
+    ctx.beginPath();
+    ctx.moveTo(x1 + nx * hw, y1 + ny * hw);
+    ctx.lineTo(x2 + nx * hw, y2 + ny * hw);
+    ctx.arc(x2, y2, hw, ang + Math.PI / 2, ang - Math.PI / 2, true);
+    ctx.lineTo(x1 - nx * hw, y1 - ny * hw);
+    ctx.arc(x1, y1, hw, ang - Math.PI / 2, ang + Math.PI / 2, true);
+    ctx.closePath();
+    return true;
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  IK solvers                                                         */
+  /* ------------------------------------------------------------------ */
+
+  function solveIK(bx, by, tx, ty, l1, l2) {
+    var dx = tx - bx, dy = ty - by;
+    var d = Math.hypot(dx, dy);
+    var minD = Math.abs(l1 - l2) + 0.001;
+    var maxD = l1 + l2 - 0.001;
+    var clamped = false;
+    var dc = d;
+    if (dc < minD) { dc = minD; clamped = true; }
+    if (dc > maxD) { dc = maxD; clamped = true; }
+    if (d < 1e-6) { dx = 1; dy = 0; d = 1; }
+    var ux = dx / d, uy = dy / d;
+    var cx = bx + ux * dc;
+    var cy = by + uy * dc;
+    var phi = Math.atan2(cy - by, cx - bx);
+    var cosA = (l1 * l1 + dc * dc - l2 * l2) / (2 * l1 * dc);
+    cosA = clamp(cosA, -1, 1);
+    var alpha = Math.acos(cosA);
+    var shoulder = phi - alpha;
+    if (dx < 0) {
+      var s1 = phi - alpha, s2 = phi + alpha;
+      var y1 = Math.sin(s1), y2 = Math.sin(s2);
+      shoulder = (y1 <= y2) ? s1 : s2;
+    }
+    var ex = bx + Math.cos(shoulder) * l1;
+    var ey = by + Math.sin(shoulder) * l1;
+    var fa = Math.atan2(cy - ey, cx - ex);
+    return {
+      ex: ex, ey: ey, wx: cx, wy: cy,
+      shoulder: shoulder, forearm: fa, clamped: clamped
+    };
+  }
+
+  function solveRobotArmIK(sx, sy, tx, ty, l1, l2) {
+    var dx = tx - sx, dy = ty - sy;
+    var d = Math.hypot(dx, dy);
+    var minD = Math.abs(l1 - l2) + 0.001;
+    var maxD = l1 + l2 - 0.001;
+    var clamped = false;
+    var dc = d;
+    if (dc < minD) { dc = minD; clamped = true; }
+    if (dc > maxD) { dc = maxD; clamped = true; }
+    if (d < 1e-6) { dx = 1; dy = 0; d = 1; }
+    var ux = dx / d, uy = dy / d;
+    var cx = sx + ux * dc;
+    var cy = sy + uy * dc;
+    var phi = Math.atan2(cy - sy, cx - sx);
+    var cosA = (l1 * l1 + dc * dc - l2 * l2) / (2 * l1 * dc);
+    cosA = clamp(cosA, -1, 1);
+    var alpha = Math.acos(cosA);
+    var s1 = phi - alpha, s2 = phi + alpha;
+    var ey1 = sy + Math.sin(s1) * l1;
+    var ey2 = sy + Math.sin(s2) * l1;
+    var shoulder = ey1 <= ey2 ? s1 : s2;
+    var ex = sx + Math.cos(shoulder) * l1;
+    var ey = sy + Math.sin(shoulder) * l1;
+    var fa = Math.atan2(cy - ey, cx - ex);
+    return {
+      ex: ex, ey: ey, wx: cx, wy: cy,
+      shoulder: shoulder, forearm: fa, clamped: clamped
+    };
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Industrial arm state                                               */
+  /* ------------------------------------------------------------------ */
+
+  function computeArmState(t) {
+    var cycleNum = Math.floor(t / ARM_CYCLE);
+    var slot = ((cycleNum % 3) + 3) % 3;
+    var cs = L.cubeSize;
+    var step = L.cubeStackStepArm;
+    var placeDownY = L.tableY - slot * step;
+
+    var keys = [
+      { u: 0.00, x: L.homeX,  y: L.homeY,             g: 1 },
+      { u: 0.10, x: L.pickX,  y: L.pickY - L.lift,    g: 1 },
+      { u: 0.20, x: L.pickX,  y: L.pickY,             g: 1 },
+      { u: 0.26, x: L.pickX,  y: L.pickY,             g: 1 },
+      { u: 0.30, x: L.pickX,  y: L.pickY,             g: 0 },
+      { u: 0.38, x: L.pickX,  y: L.pickY - L.lift,    g: 0 },
+      { u: 0.54, x: L.placeX, y: placeDownY - L.lift, g: 0 },
+      { u: 0.64, x: L.placeX, y: placeDownY,          g: 0 },
+      { u: 0.70, x: L.placeX, y: placeDownY,          g: 0 },
+      { u: 0.75, x: L.placeX, y: placeDownY,          g: 1 },
+      { u: 0.85, x: L.placeX, y: placeDownY - L.lift, g: 1 },
+      { u: 1.00, x: L.homeX,  y: L.homeY,             g: 1 }
+    ];
+
+    var phase = ((t / ARM_CYCLE) % 1 + 1) % 1;
+    var a = keys[0], b = keys[keys.length - 1];
+    for (var i = 0; i < keys.length - 1; i++) {
+      if (phase >= keys[i].u && phase <= keys[i + 1].u) {
+        a = keys[i]; b = keys[i + 1]; break;
+      }
+    }
+    var span = b.u - a.u;
+    var k = span > 1e-6 ? (phase - a.u) / span : 0;
+    k = easeInOutCubic(clamp(k, 0, 1));
+
+    var pose = {
+      x: lerp(a.x, b.x, k),
+      y: lerp(a.y, b.y, k),
+      g: lerp(a.g, b.g, k)
+    };
+
+    var ik = solveIK(
+      L.armPivotX, L.armPivotY,
+      pose.x, pose.y - L.gripLen,
+      L.armL1, L.armL2
+    );
+
+    var carried = phase >= 0.30 && phase < 0.72;
+    var cubeInBox = phase >= 0.72;
+    var showPickCube = phase < 0.30 || phase >= 0.72;
+    var pickCubeScale = phase >= 0.72 ? clamp((phase - 0.72) / 0.06, 0, 1) : 1;
+
+    return {
+      phase: phase,
+      cycleNum: cycleNum,
+      slot: slot,
+      pose: pose,
+      ik: ik,
+      carried: carried,
+      cubeInBox: cubeInBox,
+      showPickCube: showPickCube,
+      pickCubeScale: pickCubeScale
+    };
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Retro robot state                                                  */
+  /* ------------------------------------------------------------------ */
+
+  function computeRobotState(t) {
+    var rp = ((t / ROBOT_PERIOD) % 1 + 1) % 1;
+    var cycleIdx = Math.floor(t / ROBOT_PERIOD);
+    var stackPrev = ((cycleIdx % 3) + 3) % 3;
+    var R = L.robotH;
+
+    var moveRight = smoothstep(0.09, 0.45, rp);
+    var moveLeft = smoothstep(0.55, 0.96, rp);
+    var xNorm = moveRight * (1 - moveLeft);
+    if (rp > 0.45 && rp < 0.55) xNorm = 1;
+
+    var rx = L.robotTrackMin + (L.robotTrackMax - L.robotTrackMin) * xNorm;
+
+    var fr;
+    if (rp < 0.07) fr = -1;
+    else if (rp < 0.11) fr = -1 + 2 * smoothstep(0.07, 0.11, rp);
+    else if (rp < 0.53) fr = 1;
+    else if (rp < 0.57) fr = 1 - 2 * smoothstep(0.53, 0.57, rp);
+    else fr = -1;
+
+    var pickEnv = smoothstep(0.00, 0.02, rp) * (1 - smoothstep(0.055, 0.09, rp));
+    var dropEnv = smoothstep(0.44, 0.475, rp) * (1 - smoothstep(0.50, 0.535, rp));
+    var padEnv = Math.max(pickEnv, dropEnv);
+
+    var padCubeLocalY = -L.robotPadCubeOffset / R;
+    var dropTargetLocalY = padCubeLocalY - stackPrev * (L.robotStackStep / R);
+    var padTargetLocalY = pickEnv >= dropEnv ? padCubeLocalY : dropTargetLocalY;
+
+    var txLocal = lerp(0.45, L.robotPadLocalX, padEnv);
+    var tyLocal = lerp(-0.55, padTargetLocalY, padEnv);
+
+    var ik = solveRobotArmIK(0.27, -0.72, txLocal, tyLocal, 0.215, 0.215);
+
+    var gripClosed = smoothstep(0.045, 0.06, rp) * (1 - smoothstep(0.475, 0.49, rp));
+    var clawOpen = 1 - gripClosed;
+    var carrying = rp >= 0.06 && rp < 0.485;
+
+    var walkAmt =
+      smoothstep(0.09, 0.13, rp) * (1 - smoothstep(0.41, 0.45, rp)) +
+      smoothstep(0.55, 0.59, rp) * (1 - smoothstep(0.91, 0.95, rp));
+    if (walkAmt > 1) walkAmt = 1;
+
+    var stepPhase = t * 6.4;
+    var step = Math.sin(stepPhase) * walkAmt;
+    var bob = Math.abs(Math.sin(stepPhase)) * walkAmt * R * 0.015;
+
+    var leftPadVisible = rp < 0.06 || rp > 0.94;
+    var leftPadScale = rp > 0.94 ? smoothstep(0.94, 0.995, rp) : 1;
+
+    var rightPadTotal = stackPrev + (rp >= 0.485 ? 1 : 0);
+    var dropSettle = rp >= 0.485 ? (1 - smoothstep(0.485, 0.515, rp)) * R * 0.018 : 0;
+
+    return {
+      rp: rp,
+      cycleIdx: cycleIdx,
+      stackPrev: stackPrev,
+      rx: rx,
+      fr: fr,
+      xNorm: xNorm,
+      padEnv: padEnv,
+      txLocal: txLocal,
+      tyLocal: tyLocal,
+      ik: ik,
+      clawOpen: clawOpen,
+      carrying: carrying,
+      walkAmt: walkAmt,
+      step: step,
+      stepPhase: stepPhase,
+      bob: bob,
+      leftPadVisible: leftPadVisible,
+      leftPadScale: leftPadScale,
+      rightPadTotal: rightPadTotal,
+      dropSettle: dropSettle
+    };
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  10-pass self-validation                                            */
+  /* ------------------------------------------------------------------ */
+
+  var diag = { ok: true, errors: 0, tested: 0, passes: VALIDATION_PASSES };
+
+  function validateLayout() {
+    var cs = L.cubeSize;
+    var armS = L.armS;
+    var baseHalf = armS * 0.24 * 0.52;
+    var palletLeft = L.placeX - cs * 1.45;
+    var palletRight = L.placeX + cs * 1.45;
+    var conveyorLeft = L.pickX - cs * 1.30;
+    var conveyorRight = L.pickX + cs * 1.30;
+
+    if (palletLeft <= L.armBaseX + baseHalf - 0.5) return false;
+    if (palletRight >= conveyorLeft - 0.5) return false;
+    if (L.padLeftX >= L.padRightX) return false;
+    return true;
+  }
+
+  function validateArmState(arm) {
+    if (!arm || !arm.pose || !arm.ik) return false;
+    var vals = [
+      arm.pose.x, arm.pose.y, arm.pose.g,
+      arm.ik.ex, arm.ik.ey, arm.ik.wx, arm.ik.wy
+    ];
+    for (var i = 0; i < vals.length; i++) {
+      if (!finiteNum(vals[i])) return false;
+    }
+    if (arm.pose.g < -0.001 || arm.pose.g > 1.001) return false;
+    if (arm.ik.clamped) return false;
+
+    var expectedWx = arm.pose.x;
+    var expectedWy = arm.pose.y - L.gripLen;
+    if (Math.abs(arm.ik.wx - expectedWx) > 1e-2) return false;
+    if (Math.abs(arm.ik.wy - expectedWy) > 1e-2) return false;
+
+    if (arm.ik.ey > L.armPivotY + 2) return false;
+
+    var cs = L.cubeSize;
+    var step = L.cubeStackStepArm;
+
+    /* Handoff continuity at phase 0.30: carried start matches pick rest */
+    if (Math.abs(arm.phase - 0.30) < 0.008) {
+      var pickCy = arm.pose.y - cs * 0.52;
+      if (Math.abs(pickCy - (L.pickY - cs * 0.52)) > 0.5) return false;
+    }
+
+    /* Handoff continuity at phase 0.72: placed matches slot rest */
+    if (Math.abs(arm.phase - 0.72) < 0.008) {
+      var slotY = L.tableY - arm.slot * step - cs * 0.52;
+      var expectedY = arm.pose.y - cs * 0.52;
+      if (Math.abs(expectedY - slotY) > 0.05) return false;
+    }
+
+    /* Cube placement alignment while in box */
+    if (arm.cubeInBox) {
+      var slotRestY = L.tableY - arm.slot * step - cs * 0.52;
+      if (!finiteNum(slotRestY)) return false;
+    }
+    return true;
+  }
+
+  function validateRobotState(robot) {
+    if (!robot || !robot.ik) return false;
+    var vals = [
+      robot.rx, robot.fr, robot.txLocal, robot.tyLocal,
+      robot.ik.ex, robot.ik.ey, robot.ik.wx, robot.ik.wy,
+      robot.bob, robot.step
+    ];
+    for (var i = 0; i < vals.length; i++) {
+      if (!finiteNum(vals[i])) return false;
+    }
+    if (robot.rx < L.robotTrackMin - 1 || robot.rx > L.robotTrackMax + 1) return false;
+    if (robot.fr < -1.01 || robot.fr > 1.01) return false;
+    if (robot.clawOpen < -0.01 || robot.clawOpen > 1.01) return false;
+    if (robot.ik.clamped) return false;
+
+    var R = L.robotH;
+    var padCubeLocalY = -L.robotPadCubeOffset / R;
+
+    /* Pick alignment at left pad */
+    if (robot.rp > 0.02 && robot.rp < 0.04) {
+      var clawX = robot.rx + robot.fr * R * robot.ik.wx;
+      var clawY = L.robotGroundY - robot.bob + R * robot.ik.wy;
+      var padX = L.padLeftX;
+      var padY = L.robotGroundY + R * padCubeLocalY;
+      if (Math.abs(clawX - padX) > R * 0.03) return false;
+      if (Math.abs(clawY - padY) > R * 0.03) return false;
+    }
+
+    /* Drop alignment at right pad */
+    if (robot.rp > 0.478 && robot.rp < 0.492) {
+      var clawX2 = robot.rx + robot.fr * R * robot.ik.wx;
+      var clawY2 = L.robotGroundY - robot.bob + R * robot.ik.wy;
+      var padX2 = L.padRightX;
+      var targetLocalY = padCubeLocalY - robot.stackPrev * (L.robotStackStep / R);
+      var padY2 = L.robotGroundY + R * targetLocalY;
+      if (Math.abs(clawX2 - padX2) > R * 0.03) return false;
+      if (Math.abs(clawY2 - padY2) > R * 0.03) return false;
+    }
+    return true;
+  }
+
+  function runSelfValidation() {
+    diag.ok = true;
+    diag.errors = 0;
+    diag.tested = 0;
+    diag.passes = VALIDATION_PASSES;
+
+    if (!validateLayout()) {
+      diag.ok = false;
+      diag.errors++;
+    }
+
+    var samples = 360;
+
+    for (var pass = 0; pass < VALIDATION_PASSES; pass++) {
+      for (var i = 0; i < samples; i++) {
+        var ta = (i / samples) * ARM_CYCLE * 3 + pass * 0.031;
+        var arm = computeArmState(ta);
+        diag.tested++;
+        if (!validateArmState(arm)) {
+          diag.ok = false;
+          diag.errors++;
+        }
+
+        var tr = (i / samples) * ROBOT_PERIOD * 3 + pass * 0.047;
+        var robot = computeRobotState(tr);
+        diag.tested++;
+        if (!validateRobotState(robot)) {
+          diag.ok = false;
+          diag.errors++;
+        }
+      }
+    }
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Background + JARVIS core + ribbons                                 */
+  /* ------------------------------------------------------------------ */
+
+  function drawBackground(t) {
+    ctx.save();
+    for (var i = 0; i < cityLights.length; i++) {
+      var c = cityLights[i];
+      var a = c.a * (0.65 + 0.35 * Math.sin(t * 1.5 + c.p));
+      ctx.globalAlpha = a;
+      ctx.strokeStyle = c.c;
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(c.x - c.len, c.y);
+      ctx.lineTo(c.x + c.len, c.y);
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    for (var s = 0; s < bgStars.length; s++) {
+      var st = bgStars[s];
+      var aa = 0.16 + 0.24 * Math.sin(t * st.s + st.p);
+      dot(st.x, st.y, st.r, aa, st.c);
+    }
+
+    var floorY = L.armBaseY;
+    dotLine(W * 0.03, floorY, W * 0.97, floorY, 26, 1.1, 0.16, C.cyan);
+    dotLine(W * 0.08, floorY + U * 0.028, W * 0.92, floorY + U * 0.028, 26, 0.9, 0.10, C.cyan);
+    dotLine(W * 0.16, floorY + U * 0.06, W * 0.84, floorY + U * 0.06, 26, 0.8, 0.07, C.cyan);
+  }
+
+  function drawCore(t) {
+    var cx = L.coreX, cy = L.coreY;
+    var base = L.coreR;
+    if (base <= 4) return;
+
+    var pedY = H * 0.74;
+    var gradPed = ctx.createLinearGradient(cx, cy, cx, pedY);
+    gradPed.addColorStop(0, 'rgba(70, 215, 255, 0.00)');
+    gradPed.addColorStop(0.55, 'rgba(70, 215, 255, 0.11)');
+    gradPed.addColorStop(0.86, 'rgba(70, 215, 255, 0.05)');
+    gradPed.addColorStop(1, 'rgba(70, 215, 255, 0.00)');
+    ctx.save();
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = gradPed;
+    ctx.beginPath();
+    ctx.moveTo(cx - base * 0.55, cy + base * 0.65);
+    ctx.lineTo(cx + base * 0.55, cy + base * 0.65);
+    ctx.lineTo(cx + base * 1.10, pedY);
+    ctx.lineTo(cx - base * 1.10, pedY);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+
+    var ringR = base * 1.68;
+    dotRing(cx, cy, ringR, 84, t * 0.06, 1.1, 0.20, C.cyan);
+    dotRing(cx, cy, ringR * 0.93, 64, -t * 0.09, 1.0, 0.16, C.cyan);
+
+    ctx.save();
+    ctx.lineWidth = 1.8;
+    ctx.lineCap = 'round';
+    for (var seg = 0; seg < 5; seg++) {
+      var a0 = t * 0.28 + seg * 1.256;
+      ctx.strokeStyle = C.cyan;
+      ctx.globalAlpha = 0.42;
+      ctx.beginPath();
+      ctx.arc(cx, cy, ringR, a0, a0 + 0.62);
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    for (var o = 0; o < orbitNodes.length; o++) {
+      var nd = orbitNodes[o];
+      var na = nd.baseAng + t * nd.sp;
+      var nr = base * nd.rad;
+      var nx = cx + Math.cos(na) * nr;
+      var ny = cy + Math.sin(na) * nr;
+      dot(nx, ny, 2.2, 0.18, C.cyan);
+      dot(nx, ny, 1.3, 0.82, C.ice);
+    }
+
+    var globeR = base * 1.14;
+    var tilt = 0.36;
+    var cosT = Math.cos(tilt), sinT = Math.sin(tilt);
+
+    for (var l = 1; l < 8; l++) {
+      var lonPhase = (l / 8) * Math.PI + t * 0.18;
+      var rx = Math.abs(Math.cos(lonPhase)) * globeR;
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(-0.16 + Math.sin(t * 0.2) * 0.04);
+      ctx.globalAlpha = 0.15 + 0.09 * Math.abs(Math.sin(lonPhase));
+      ctx.strokeStyle = C.cyan;
+      ctx.lineWidth = 0.95;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, Math.max(0.5, rx), globeR, 0, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    for (var la = 1; la < 6; la++) {
+      var phi = (la / 6) * Math.PI - Math.PI / 2;
+      var yOff = Math.sin(phi) * globeR * 0.92;
+      var rr = Math.cos(phi) * globeR;
+      dotRing(cx, cy + yOff * cosT, rr, Math.max(10, Math.round(rr / 5)), t * 0.12 + la, 0.85, 0.14, C.cyan);
+    }
+
+    var rotY = t * 0.24;
+    for (var g = 0; g < globeDots.length; g++) {
+      var gd = globeDots[g];
+      var lon = gd.lon + rotY;
+      var lat = gd.lat;
+      var x3 = Math.cos(lat) * Math.sin(lon);
+      var y3 = Math.sin(lat);
+      var z3 = Math.cos(lat) * Math.cos(lon);
+      var yT = y3 * cosT - z3 * sinT;
+      var zT = y3 * sinT + z3 * cosT;
+      if (zT > -0.25) {
+        var px = cx + x3 * globeR;
+        var py = cy + yT * globeR;
+        var vis = 0.28 + 0.48 * Math.max(0, (zT + 0.25) / 1.25);
+        dot(px, py, gd.r * 0.9, gd.a * vis * 0.85, C.ice);
+      }
+    }
+
+    var coreR = base * 0.60;
+    var pulse = 1 + 0.045 * Math.sin(t * 3.2);
+
+    var aura = ctx.createRadialGradient(cx, cy, coreR * 0.4, cx, cy, coreR * 1.65);
+    aura.addColorStop(0, 'rgba(255, 170, 70, 0.34)');
+    aura.addColorStop(0.45, 'rgba(255, 120, 30, 0.13)');
+    aura.addColorStop(0.78, 'rgba(70, 200, 255, 0.07)');
+    aura.addColorStop(1, 'rgba(40, 150, 255, 0)');
+    ctx.save();
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = aura;
+    ctx.beginPath();
+    ctx.arc(cx, cy, coreR * 1.65, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    var plasma = ctx.createRadialGradient(
+      cx - coreR * 0.15, cy - coreR * 0.15, coreR * 0.05,
+      cx, cy, coreR * pulse
+    );
+    plasma.addColorStop(0, 'rgba(255, 250, 220, 0.92)');
+    plasma.addColorStop(0.28, 'rgba(255, 205, 95, 0.82)');
+    plasma.addColorStop(0.62, 'rgba(255, 115, 20, 0.50)');
+    plasma.addColorStop(0.88, 'rgba(170, 45, 0, 0.22)');
+    plasma.addColorStop(1, 'rgba(80, 20, 0, 0)');
+    ctx.save();
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = plasma;
+    ctx.beginPath();
+    ctx.arc(cx, cy, coreR * pulse, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    dotRing(cx, cy, coreR * pulse, 36, t * 0.55, 1.5, 0.48, C.gold);
+    dotRing(cx, cy, coreR * 0.84, 28, -t * 0.85, 1.3, 0.56, C.amber);
+    dotRing(cx, cy, coreR * 0.56, 20, t * 1.2, 1.1, 0.64, C.ice);
+
+    for (var sp = 0; sp < coreSparks.length; sp++) {
+      var cs = coreSparks[sp];
+      var ang2 = cs.ang + t * cs.sp;
+      var rr2 = coreR * cs.rad * (0.92 + 0.08 * Math.sin(t * 4 + cs.p));
+      dot(
+        cx + Math.cos(ang2) * rr2,
+        cy + Math.sin(ang2) * rr2,
+        cs.size,
+        0.38 + 0.28 * Math.sin(t * 5 + cs.p),
+        sp % 3 === 0 ? C.ice : C.gold
+      );
+    }
+
+    dot(cx, cy, coreR * 0.20, 0.82, C.white);
+    dot(cx, cy, coreR * 0.11, 1.0, C.white);
+  }
+
+  function drawRibbons(t) {
+    for (var r = 0; r < ribbonPoints.length; r++) {
+      var pts = ribbonPoints[r];
+      var head = (t * 0.14 + r * 0.31) % 1;
+      var steps = 64;
+      for (var i = 0; i <= steps; i++) {
+        var f = i / steps;
+        var p = sampleCatmullRom(pts, f);
+        var distToHead = Math.abs(f - head);
+        if (distToHead > 0.5) distToHead = 1 - distToHead;
+        var glow = Math.max(0, 1 - distToHead * 7);
+        var alpha = 0.055 + glow * 0.44;
+        dot(p.x, p.y, 1.0 + glow * 1.0, alpha * 0.58, C.cyan);
+      }
+      var hp = sampleCatmullRom(pts, head);
+      dot(hp.x, hp.y, 3.6, 0.20, C.cyan);
+      dot(hp.x, hp.y, 1.9, 0.86, C.ice);
+      dot(hp.x, hp.y, 1.0, 0.96, C.white);
+    }
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Cube renderer                                                      */
+  /* ------------------------------------------------------------------ */
+
+  function drawCube(cx, cy, size, rot, alpha, color, isCyan) {
+    if (size <= 0.5 || alpha <= 0.015) return;
+    if (!finiteNum(cx) || !finiteNum(cy)) return;
+    var s = size * 0.5;
+    var ox = size * 0.34;
+    var oy = -size * 0.32;
+
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.rotate(rot || 0);
+    ctx.globalAlpha = alpha;
+    ctx.lineJoin = 'round';
+    ctx.shadowColor = color || C.gold;
+    ctx.shadowBlur = Math.min(10, size * 0.35);
+
+    var fillTop = isCyan ? 'rgba(90, 210, 255, 0.12)' : 'rgba(255, 190, 90, 0.13)';
+    var fillSide = isCyan ? 'rgba(50, 160, 220, 0.09)' : 'rgba(255, 150, 50, 0.09)';
+    var lw = Math.max(1.1, size * 0.045);
+
+    ctx.beginPath();
+    ctx.moveTo(-s, -s);
+    ctx.lineTo(-s + ox, -s + oy);
+    ctx.lineTo(s + ox, -s + oy);
+    ctx.lineTo(s, -s);
+    ctx.closePath();
+    ctx.fillStyle = fillTop;
+    ctx.fill();
+    ctx.strokeStyle = color || C.gold;
+    ctx.lineWidth = lw;
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.moveTo(s, -s);
+    ctx.lineTo(s + ox, -s + oy);
+    ctx.lineTo(s + ox, s + oy);
+    ctx.lineTo(s, s);
+    ctx.closePath();
+    ctx.fillStyle = fillSide;
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.moveTo(-s, -s);
+    ctx.lineTo(s, -s);
+    ctx.lineTo(s, s);
+    ctx.lineTo(-s, s);
+    ctx.closePath();
+    ctx.fillStyle = 'rgba(5, 14, 22, 0.55)';
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.shadowBlur = 0;
+    ctx.fillStyle = '#fff6dd';
+    ctx.beginPath();
+    ctx.arc(0, 0, Math.max(1.1, size * 0.085), 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.fillStyle = color || C.gold;
+    var d = s * 0.54;
+    var dotR = Math.max(0.85, size * 0.034);
+    ctx.beginPath(); ctx.arc(-d, -d, dotR, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(d, -d, dotR, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(d, d, dotR, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(-d, d, dotR, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Conveyor + pallet                                                  */
+  /* ------------------------------------------------------------------ */
+
+  function drawConveyor(t, arm) {
+    var x = L.pickX;
+    var y = L.pickY;
+    var cs = L.cubeSize;
+    var floorY = L.armBaseY;
+
+    ctx.save();
+    ctx.globalAlpha = 0.9;
+    ctx.strokeStyle = C.cyan;
+    ctx.lineWidth = 1.4;
+    ctx.shadowColor = C.cyan;
+    ctx.shadowBlur = 6;
+
+    ctx.beginPath();
+    ctx.moveTo(x - cs * 1.30, y);
+    ctx.lineTo(x + cs * 1.30, y);
+    ctx.stroke();
+
+    ctx.shadowBlur = 0;
+    ctx.globalAlpha = 0.65;
+    ctx.beginPath();
+    ctx.moveTo(x - cs * 1.02, y);
+    ctx.lineTo(x - cs * 1.12, floorY);
+    ctx.moveTo(x + cs * 1.02, y);
+    ctx.lineTo(x + cs * 1.12, floorY);
+    ctx.stroke();
+    ctx.restore();
+
+    dotLine(x - cs * 1.16, y + 3, x + cs * 1.16, y + 3, 6, 1.2, 0.45, C.cyan);
+    dotLine(x - cs * 1.05, floorY, x + cs * 1.05, floorY, 7, 1.0, 0.25, C.cyan);
+
+    if (arm.phase > 0.08 && arm.phase < 0.32) {
+      var pulse = 0.5 + 0.5 * Math.sin(t * 6);
+      dotRing(x, y - cs * 0.52, cs * 0.85, 16, t * 0.8, 1.2, 0.35 + 0.25 * pulse, C.cyan);
+    }
+
+    if (arm.showPickCube && arm.pickCubeScale > 0.02) {
+      var sz = cs * arm.pickCubeScale;
+      var bob = Math.sin(t * 3 + 1) * cs * 0.025;
+      drawCube(x, y - cs * 0.52 + bob, sz, 0.06 * Math.sin(t * 1.7), 0.95, C.gold, false);
+    }
+
+    ctx.save();
+    ctx.globalAlpha = 0.55;
+    ctx.fillStyle = C.cyan;
+    ctx.font = '500 ' + Math.max(7, Math.round(cs * 0.22)) + 'px "JetBrains Mono", monospace';
+    ctx.fillText('INFEED // A', x - cs * 1.10, y + cs * 0.55);
+    ctx.restore();
+  }
+
+  function drawPallet(t, arm) {
+    var x = L.placeX;
+    var y = L.placeY;
+    var cs = L.cubeSize;
+    var step = L.cubeStackStepArm;
+    var floorY = L.armBaseY;
+    var slot = arm.slot;
+
+    ctx.save();
+    ctx.globalAlpha = 0.92;
+    ctx.strokeStyle = C.cyan;
+    ctx.lineWidth = 1.4;
+    ctx.shadowColor = C.cyan;
+    ctx.shadowBlur = 6;
+    ctx.beginPath();
+    ctx.moveTo(x - cs * 1.45, y);
+    ctx.lineTo(x + cs * 1.45, y);
+    ctx.lineTo(x + cs * 1.22, y + cs * 0.52);
+    ctx.lineTo(x - cs * 1.22, y + cs * 0.52);
+    ctx.closePath();
+    ctx.stroke();
+    ctx.restore();
+
+    dotLine(x - cs * 1.22, y + cs * 0.38, x + cs * 1.22, y + cs * 0.38, 5, 1.1, 0.40, C.cyan);
+    dotLine(x - cs * 0.95, y + cs * 0.52, x - cs * 0.95, floorY, 6, 1.0, 0.25, C.cyan);
+    dotLine(x + cs * 0.95, y + cs * 0.52, x + cs * 0.95, floorY, 6, 1.0, 0.25, C.cyan);
+
+    var boxW = cs * 1.22;
+    var boxH = step * 2.85;
+    ctx.save();
+    ctx.globalAlpha = 0.22;
+    ctx.strokeStyle = C.cyan;
+    ctx.lineWidth = 1.1;
+    ctx.beginPath();
+    ctx.moveTo(x - boxW, y);
+    ctx.lineTo(x - boxW, y - boxH);
+    ctx.lineTo(x + boxW, y - boxH);
+    ctx.lineTo(x + boxW, y);
+    ctx.stroke();
+    ctx.restore();
+
+    var visibleSlots = arm.cubeInBox ? slot + 1 : slot;
+    if (visibleSlots > 3) visibleSlots = 3;
+
+    for (var i = 0; i < visibleSlots; i++) {
+      var cy = L.tableY - i * step - cs * 0.52;
+      var rot = (i === 1 ? 0.08 : (i === 2 ? -0.07 : 0)) + 0.015 * Math.sin(t * 1.8 + i);
+      var settle = 0;
+      var alpha = 0.96;
+      if (i === slot && arm.cubeInBox) {
+        var p = clamp((arm.phase - 0.72) / 0.08, 0, 1);
+        settle = Math.sin(p * Math.PI) * cs * 0.08;
+        alpha = lerp(0.75, 1, p);
+      }
+      drawCube(x, cy + settle, cs, rot, alpha, C.gold, false);
+    }
+
+    if (arm.phase >= 0.72 && arm.phase < 0.84) {
+      var p2 = (arm.phase - 0.72) / 0.12;
+      var ringY = L.tableY - slot * step - cs * 0.52;
+      dotRing(x, ringY, cs * (0.65 + p2 * 0.75), 18, t * 1.2, 1.3, (1 - p2) * 0.65, C.gold);
+    }
+
+    ctx.save();
+    ctx.globalAlpha = 0.58;
+    ctx.fillStyle = C.gold;
+    ctx.font = '500 ' + Math.max(7, Math.round(cs * 0.22)) + 'px "JetBrains Mono", monospace';
+    ctx.fillText('STACK // B  ' + visibleSlots + '/3', x - cs * 1.25, y + cs * 1.10);
+    ctx.restore();
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Industrial robotic arm renderer                                    */
+  /* ------------------------------------------------------------------ */
+
+  function drawArmSegment(x1, y1, x2, y2, width) {
+    var len = Math.hypot(x2 - x1, y2 - y1);
+    if (len < 0.5) return;
+    var hw = width * 0.5;
+    var ang = Math.atan2(y2 - y1, x2 - x1);
+    var nx = -Math.sin(ang), ny = Math.cos(ang);
+
+    ctx.save();
+    if (!capsulePath(x1, y1, x2, y2, hw)) { ctx.restore(); return; }
+    ctx.fillStyle = 'rgba(4, 12, 20, 0.92)';
+    ctx.fill();
+    ctx.strokeStyle = C.ice;
+    ctx.lineWidth = Math.max(1.6, width * 0.085);
+    ctx.lineJoin = 'round';
+    ctx.shadowColor = C.cyan;
+    ctx.shadowBlur = 9;
+    ctx.stroke();
+    ctx.restore();
+
+    /* inner structural rib & rivets */
+    var inset = hw * 0.52;
+    dotLine(x1 + nx * inset, y1 + ny * inset, x2 + nx * inset, y2 + ny * inset, 14, 0.9, 0.34, C.cyan);
+    dotLine(x1 - nx * inset, y1 - ny * inset, x2 - nx * inset, y2 - ny * inset, 14, 0.9, 0.28, C.cyan);
+    dotLine(x1, y1, x2, y2, 11, 1.0, 0.22, C.ice);
+  }
+
+  function drawJoint(x, y, r, phase, label) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(4, 12, 20, 0.96)';
+    ctx.fill();
+    ctx.strokeStyle = C.ice;
+    ctx.lineWidth = Math.max(1.6, r * 0.10);
+    ctx.shadowColor = C.cyan;
+    ctx.shadowBlur = 10;
+    ctx.stroke();
+    ctx.restore();
+
+    ctx.save();
+    ctx.strokeStyle = C.cyan;
+    ctx.lineWidth = Math.max(1.1, r * 0.055);
+    ctx.globalAlpha = 0.72;
+    ctx.beginPath();
+    ctx.arc(x, y, r * 0.68, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.restore();
+
+    dotRing(x, y, r * 0.64, Math.max(10, Math.round(r * 0.55)), phase, Math.max(1.1, r * 0.075), 0.78, C.ice);
+    dotRing(x, y, r * 0.36, Math.max(8, Math.round(r * 0.34)), -phase * 0.7, Math.max(1.0, r * 0.065), 0.82, C.cyan);
+    dot(x, y, r * 0.18, 0.96, C.white);
+
+    if (label) {
+      ctx.save();
+      ctx.globalAlpha = 0.50;
+      ctx.fillStyle = C.cyan;
+      ctx.font = '500 ' + Math.max(6.5, Math.round(r * 0.19)) + 'px "JetBrains Mono", monospace';
+      ctx.fillText(label, x - r * 0.9, y + r * 1.75);
+      ctx.restore();
+    }
+  }
+
+  function drawRoboticArm(t, arm) {
+    var S = L.armS;
+    var px = L.armPivotX;
+    var py = L.armPivotY;
+    var ex = arm.ik.ex;
+    var ey = arm.ik.ey;
+    var wx = arm.ik.wx;
+    var wy = arm.ik.wy;
+    var pose = arm.pose;
+    var cs = L.cubeSize;
+
+    ctx.save();
+    ctx.globalAlpha = 0.35;
+    ctx.fillStyle = 'rgba(2, 6, 12, 0.7)';
+    ctx.beginPath();
+    ctx.ellipse(L.armBaseX, L.armBaseY + S * 0.025, S * 0.23, S * 0.05, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    /* Base pedestal */
+    var pedW = S * 0.24;
+    var pedH = (L.armBaseY - py) + S * 0.05;
+    ctx.save();
+    ctx.fillStyle = 'rgba(4, 12, 20, 0.92)';
+    ctx.strokeStyle = C.ice;
+    ctx.lineWidth = Math.max(1.6, S * 0.008);
+    ctx.shadowColor = C.cyan;
+    ctx.shadowBlur = 8;
+
+    roundRectPath(px - pedW * 0.58, L.armBaseY - S * 0.032, pedW * 1.16, S * 0.042, S * 0.010);
+    ctx.fill();
+    ctx.stroke();
+
+    roundRectPath(px - pedW * 0.34, py + S * 0.04, pedW * 0.68, pedH - S * 0.09, S * 0.012);
+    ctx.fill();
+    ctx.stroke();
+
+    roundRectPath(px - pedW * 0.52, py - S * 0.032, pedW * 1.04, S * 0.085, S * 0.012);
+    ctx.fill();
+    ctx.stroke();
+    ctx.restore();
+
+    dotLine(px - pedW * 0.45, L.armBaseY - S * 0.014, px + pedW * 0.45, L.armBaseY - S * 0.014, 9, 1.2, 0.68, C.ice);
+    dotLine(px - pedW * 0.25, py + S * 0.15, px + pedW * 0.25, py + S * 0.15, 10, 1.1, 0.42, C.cyan);
+
+    /* Flexible cable arch */
+    var cx0 = px + (ex - px) * 0.22;
+    var cy0 = py + (ey - py) * 0.22;
+    var cx1 = ex + (wx - ex) * 0.25;
+    var cy1 = ey + (wy - ey) * 0.25;
+    var midX = (cx0 + cx1) * 0.5 - S * 0.05;
+    var midY = Math.min(cy0, cy1) - S * 0.12;
+
+    for (var i = 0; i <= 32; i++) {
+      var f = i / 32;
+      var inv = 1 - f;
+      var hx = inv * inv * cx0 + 2 * inv * f * midX + f * f * cx1;
+      var hy = inv * inv * cy0 + 2 * inv * f * midY + f * f * cy1;
+      dot(hx, hy, (i % 2 === 0) ? 1.4 : 0.85, (i % 2 === 0) ? 0.70 : 0.38, (i % 2 === 0) ? C.cyan : C.ice);
+      if (i % 6 === 0) {
+        dotRing(hx, hy, S * 0.020, 8, t * 0.8, 1.2, 0.76, C.ice);
+      }
+    }
+
+    /* Arm segments */
+    drawArmSegment(px, py, ex, ey, S * 0.080);
+    drawArmSegment(ex, ey, wx, wy, S * 0.066);
+
+    /* Joints */
+    drawJoint(px, py, S * 0.092, t * 0.45, 'S1');
+    drawJoint(ex, ey, S * 0.084, -t * 0.60, 'E2');
+    drawJoint(wx, wy, S * 0.050, t * 0.85, 'W3');
+
+    /* Wrist housing + gripper */
+    var gripTop = wy + S * 0.012;
+    var gripBot = pose.y;
+    var gripW = S * 0.052;
+    var g = pose.g;
+
+    ctx.save();
+    ctx.fillStyle = 'rgba(4, 12, 20, 0.94)';
+    ctx.strokeStyle = C.ice;
+    ctx.lineWidth = Math.max(1.4, S * 0.0068);
+    ctx.shadowColor = C.cyan;
+    ctx.shadowBlur = 7;
+    roundRectPath(pose.x - gripW * 0.5, gripTop, gripW, S * 0.042, S * 0.007);
+    ctx.fill();
+    ctx.stroke();
+    ctx.restore();
+
+    dotLine(pose.x - gripW * 0.42, gripTop + S * 0.012, pose.x + gripW * 0.42, gripTop + S * 0.012, 4, 1.2, 0.72, C.ice);
+    dotLine(pose.x - gripW * 0.42, gripTop + S * 0.027, pose.x + gripW * 0.42, gripTop + S * 0.027, 4, 1.1, 0.54, C.cyan);
+
+    var fingerBaseY = gripTop + S * 0.040;
+    var spread = lerp(cs * 0.50, cs * 0.86, g);
+    var fingerThick = S * 0.016;
+    var innerX = cs * 0.40;
+
+    for (var side = -1; side <= 1; side += 2) {
+      var fx = pose.x + side * spread;
+      var inX = pose.x + side * innerX;
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(pose.x + side * fingerThick * 1.05, fingerBaseY);
+      ctx.lineTo(fx + side * fingerThick, fingerBaseY);
+      ctx.lineTo(fx, gripBot - S * 0.009);
+      ctx.quadraticCurveTo(fx, gripBot, inX + side * fingerThick * 0.25, gripBot + S * 0.003);
+      ctx.lineTo(inX, gripBot - S * 0.011);
+      ctx.lineTo(pose.x + side * fingerThick * 0.9, fingerBaseY + S * 0.018);
+      ctx.closePath();
+
+      ctx.fillStyle = 'rgba(4, 12, 20, 0.95)';
+      ctx.fill();
+      ctx.strokeStyle = C.ice;
+      ctx.lineWidth = Math.max(1.3, S * 0.0062);
+      ctx.shadowColor = C.cyan;
+      ctx.shadowBlur = 6;
+      ctx.stroke();
+      ctx.restore();
+
+      dot(inX, gripBot - S * 0.013, Math.max(1.2, S * 0.0085), 0.85, C.amber);
+    }
+
+    if (arm.carried) {
+      var carryRot = 0.025 * Math.sin(t * 3.1);
+      drawCube(pose.x, pose.y - cs * 0.52, cs, carryRot, 0.97, C.gold, false);
+    }
+
+    if (arm.phase > 0.10 && arm.phase < 0.30) {
+      dotRing(L.pickX, L.pickY - cs * 0.52, cs * 1.10, 20, t * 0.6, 1.2, 0.30, C.cyan);
+    } else if (arm.phase > 0.46 && arm.phase < 0.70) {
+      dotRing(L.placeX, L.tableY - arm.slot * L.cubeStackStepArm - cs * 0.52, cs * 1.10, 20, -t * 0.6, 1.2, 0.30, C.gold);
+    }
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Retro robot pads + renderer                                        */
+  /* ------------------------------------------------------------------ */
+
+  function drawPadWorld(cx, groundY, R, cubeCount, isLeft, rp, settleTop, topScale) {
+    var pedW = R * 0.30;
+    var pedH = L.robotPedH;
+    var rcs = L.robotCubeSize;
+
+    ctx.save();
+    ctx.globalAlpha = 0.28;
+    ctx.fillStyle = 'rgba(2, 6, 12, 0.8)';
+    ctx.beginPath();
+    ctx.ellipse(cx, groundY + R * 0.015, pedW * 0.9, R * 0.035, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    ctx.save();
+    ctx.fillStyle = 'rgba(4, 12, 20, 0.92)';
+    ctx.strokeStyle = C.ice;
+    ctx.lineWidth = Math.max(1.4, R * 0.012);
+    ctx.shadowColor = C.cyan;
+    ctx.shadowBlur = 6;
+    roundRectPath(cx - pedW * 0.5, groundY - pedH, pedW, pedH, R * 0.02);
+    ctx.fill();
+    ctx.stroke();
+    ctx.restore();
+
+    dotLine(cx - pedW * 0.52, groundY - pedH, cx + pedW * 0.52, groundY - pedH, 5, 1.3, 0.80, C.ice);
+    dotLine(cx - pedW * 0.42, groundY - pedH * 0.35, cx + pedW * 0.42, groundY - pedH * 0.35, 7, 1.0, 0.35, C.cyan);
+
+    for (var i = 0; i < cubeCount; i++) {
+      var cy = groundY - L.robotPadCubeOffset - i * L.robotStackStep;
+      var isTopNew = !isLeft && i === cubeCount - 1 && rp >= 0.485 && rp < 0.52;
+      if (isTopNew) cy -= settleTop;
+      var rot = 0.04 * Math.sin(i * 1.7 + 1);
+      var sz = rcs;
+      if (isLeft && i === cubeCount - 1 && rp > 0.94) {
+        sz *= (topScale === undefined ? 1 : topScale);
+      }
+      drawCube(cx, cy, sz, rot, 0.96, isLeft ? C.gold : C.cyan, !isLeft);
+    }
+
+    ctx.save();
+    ctx.globalAlpha = 0.52;
+    ctx.fillStyle = isLeft ? C.gold : C.cyan;
+    ctx.font = '500 ' + Math.max(6.5, Math.round(R * 0.075)) + 'px "JetBrains Mono", monospace';
+    ctx.textAlign = 'center';
+    ctx.fillText(isLeft ? 'PICK PAD' : 'DROP PAD', cx, groundY + R * 0.10);
+    ctx.restore();
+  }
+
+  function drawRetroRobot(t, robot) {
+    var R = L.robotH;
+    var gy = L.robotGroundY;
+    var rx = robot.rx;
+    var fr = robot.fr;
+    if (Math.abs(fr) < 0.18) fr = fr >= 0 ? 0.18 : -0.18;
+    var bob = robot.bob;
+
+    function X(lx) { return rx + lx * R * fr; }
+    function Y(ly) { return gy - bob + ly * R; }
+    function ptW(lx, ly) { return { x: X(lx), y: Y(ly) }; }
+
+    function lrect(x1, y1, x2, y2, fill, stroke, lwPx, radLocal, glowColor) {
+      var px1 = X(x1), px2 = X(x2);
+      var px = Math.min(px1, px2);
+      var pw = Math.abs(px2 - px1);
+      var py1 = Y(y1), py2 = Y(y2);
+      var py = Math.min(py1, py2);
+      var ph = Math.abs(py2 - py1);
+      ctx.save();
+      if (fill) {
+        ctx.fillStyle = fill;
+        roundRectPath(px, py, pw, ph, (radLocal || 0) * R);
+        ctx.fill();
+      }
+      if (stroke) {
+        ctx.strokeStyle = stroke;
+        ctx.lineWidth = lwPx || 1.5;
+        ctx.lineJoin = 'round';
+        if (glowColor) {
+          ctx.shadowColor = glowColor;
+          ctx.shadowBlur = 6;
+        }
+        roundRectPath(px, py, pw, ph, (radLocal || 0) * R);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function lcircle(cxL, cyL, rL, fill, stroke, lwPx, glowColor) {
+      var cxW = X(cxL), cyW = Y(cyL);
+      var rW = rL * R;
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(cxW, cyW, rW, 0, Math.PI * 2);
+      if (fill) {
+        ctx.fillStyle = fill;
+        ctx.fill();
+      }
+      if (stroke) {
+        ctx.strokeStyle = stroke;
+        ctx.lineWidth = lwPx || 1.5;
+        if (glowColor) {
+          ctx.shadowColor = glowColor;
+          ctx.shadowBlur = 7;
+        }
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function lpoly(pts, fill, stroke, lwPx, glowColor, close) {
+      if (!pts.length) return;
+      ctx.save();
+      ctx.beginPath();
+      for (var i = 0; i < pts.length; i++) {
+        var wx = X(pts[i][0]), wy = Y(pts[i][1]);
+        if (i === 0) ctx.moveTo(wx, wy);
+        else ctx.lineTo(wx, wy);
+      }
+      if (close !== false) ctx.closePath();
+      if (fill) {
+        ctx.fillStyle = fill;
+        ctx.fill();
+      }
+      if (stroke) {
+        ctx.strokeStyle = stroke;
+        ctx.lineWidth = lwPx || 1.5;
+        ctx.lineJoin = 'round';
+        if (glowColor) {
+          ctx.shadowColor = glowColor;
+          ctx.shadowBlur = 7;
+        }
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function lseg(x1, y1, x2, y2, thickPx, fill, stroke, glowColor) {
+      var p1 = ptW(x1, y1), p2 = ptW(x2, y2);
+      if (!capsulePath(p1.x, p1.y, p2.x, p2.y, thickPx * 0.5)) return;
+      ctx.save();
+      ctx.fillStyle = fill || 'rgba(5, 14, 22, 0.94)';
+      ctx.fill();
+      ctx.strokeStyle = stroke || C.ice;
+      ctx.lineWidth = Math.max(1.4, thickPx * 0.16);
+      ctx.shadowColor = glowColor || C.cyan;
+      ctx.shadowBlur = 6;
+      ctx.stroke();
+      ctx.restore();
+
+      dotLine(p1.x, p1.y, p2.x, p2.y, 7, 1.0, 0.30, C.cyan);
+    }
+
+    /* Ground shadow */
+    ctx.save();
+    ctx.globalAlpha = 0.34;
+    ctx.fillStyle = 'rgba(2, 6, 12, 0.8)';
+    ctx.beginPath();
+    ctx.ellipse(rx, gy + R * 0.025, R * 0.34, R * 0.055, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    /* Back arm — hangs naturally down-back */
+    var backAng = 2.25 - robot.step * 0.35;
+    var bx1 = -0.27, by1 = -0.72;
+    var bx2 = bx1 + Math.cos(backAng) * 0.17;
+    var by2 = by1 + Math.sin(backAng) * 0.17;
+    var foreAngBack = 1.75 + robot.step * 0.30;
+    var bx3 = bx2 + Math.cos(foreAngBack) * 0.15;
+    var by3 = by2 + Math.sin(foreAngBack) * 0.15;
+
+    lseg(bx1, by1, bx2, by2, R * 0.090, 'rgba(5, 14, 22, 0.94)', C.ice, C.cyan);
+    lcircle(bx2, by2, 0.040, 'rgba(4, 12, 20, 0.96)', C.ice, 1.4, C.cyan);
+    lseg(bx2, by2, bx3, by3, R * 0.078, 'rgba(5, 14, 22, 0.94)', C.ice, C.cyan);
+    lcircle(bx3, by3, 0.030, 'rgba(4, 12, 20, 0.96)', C.cyan, 1.2, C.cyan);
+
+    for (var bs = -1; bs <= 1; bs += 2) {
+      var ba = foreAngBack + bs * 0.28;
+      lpoly([
+        [bx3 + Math.cos(foreAngBack) * 0.018, by3 + Math.sin(foreAngBack) * 0.018],
+        [bx3 + Math.cos(ba) * 0.070, by3 + Math.sin(ba) * 0.070],
+        [bx3 + Math.cos(ba + bs * 0.5) * 0.052, by3 + Math.sin(ba + bs * 0.5) * 0.052]
+      ], 'rgba(5, 14, 22, 0.94)', C.ice, 1.3, C.cyan, true);
+    }
+
+    /* Legs & feet */
+    var stepL = robot.step * 0.075;
+    var stepR = -robot.step * 0.075;
+    var liftL = Math.max(0, Math.cos(robot.stepPhase)) * 0.035 * robot.walkAmt;
+    var liftR = Math.max(0, -Math.cos(robot.stepPhase)) * 0.035 * robot.walkAmt;
+
+    function drawLeg(side, stepX, liftY) {
+      var footCx = side * 0.105 + stepX;
+      var footTop = -0.075 - liftY;
+      lpoly([
+        [footCx - 0.095, footTop],
+        [footCx + 0.085, footTop],
+        [footCx + 0.115, -liftY],
+        [footCx - 0.115, -liftY]
+      ], 'rgba(5, 14, 22, 0.95)', C.ice, 1.6, C.cyan, true);
+      dotLine(X(footCx - 0.085), Y(footTop + 0.015), X(footCx + 0.085), Y(footTop + 0.015), 6, 1.0, 0.45, C.cyan);
+
+      lrect(footCx - 0.052, -0.38, footCx + 0.052, footTop, 'rgba(5, 14, 22, 0.94)', C.ice, 1.5, 0.015, C.cyan);
+      lrect(footCx - 0.062, -0.42, footCx + 0.062, -0.35, 'rgba(4, 12, 20, 0.96)', C.cyan, 1.4, 0.03, C.cyan);
+      dotRing(X(footCx), Y(-0.385), R * 0.048, 8, 0, 1.0, 0.60, C.cyan);
+      lrect(side * 0.085 + stepX * 0.45 - 0.058, -0.555, side * 0.085 + stepX * 0.45 + 0.058, -0.42, 'rgba(5, 14, 22, 0.94)', C.ice, 1.5, 0.012, C.cyan);
+    }
+
+    drawLeg(-1, stepL, liftL);
+    drawLeg(1, stepR, liftR);
+
+    /* Pelvis */
+    lrect(-0.20, -0.60, 0.20, -0.525, 'rgba(5, 14, 22, 0.95)', C.ice, 1.5, 0.02, C.cyan);
+    dotLine(X(-0.16), Y(-0.56), X(0.16), Y(-0.56), 6, 1.0, 0.42, C.cyan);
+
+    /* Torso */
+    lrect(-0.245, -0.81, 0.245, -0.555, 'rgba(5, 14, 22, 0.96)', C.ice, 1.9, 0.022, C.cyan);
+
+    for (var h = 0; h < 5; h++) {
+      var hy = -0.78 + h * 0.035;
+      dotLine(X(0.19), Y(hy), X(0.24), Y(hy - 0.03), 4, 1.0, 0.32, C.cyan);
+    }
+
+    for (var v = 0; v < 4; v++) {
+      var vx = -0.165 + v * 0.032;
+      lrect(vx, -0.765, vx + 0.020, -0.655, 'rgba(2, 8, 14, 0.95)', C.ice, 1.2, 0.008, C.cyan);
+      dotLine(X(vx + 0.010), Y(-0.75), X(vx + 0.010), Y(-0.67), 5, 0.9, 0.35, C.cyan);
+    }
+
+    for (var dIdx = 0; dIdx < 4; dIdx++) {
+      var dxL = -0.155 + dIdx * 0.035;
+      lcircle(dxL, -0.605, 0.011, 'rgba(4, 12, 20, 0.96)', C.ice, 1.1, null);
+      dot(X(dxL), Y(-0.605), R * 0.005, 0.85, dIdx % 2 === 0 ? C.amber : C.cyan);
+    }
+
+    /* Chest display 000B */
+    lrect(0.015, -0.775, 0.215, -0.615, 'rgba(3, 10, 16, 0.96)', C.ice, 1.5, 0.014, C.cyan);
+    lrect(0.028, -0.762, 0.202, -0.628, null, C.cyan, 1.1, 0.010, null);
+
+    ctx.save();
+    ctx.fillStyle = C.ice;
+    ctx.shadowColor = C.cyan;
+    ctx.shadowBlur = 6;
+    ctx.font = '600 ' + Math.max(7, Math.round(R * 0.068)) + 'px "JetBrains Mono", monospace';
+    ctx.textAlign = 'center';
+    ctx.fillText('000B', X(0.115), Y(-0.672));
+    ctx.restore();
+
+    var ledBlink = 0.5 + 0.5 * Math.sin(t * 5.5);
+    lcircle(-0.205, -0.785, 0.012, C.amber, null, 0, null);
+    ctx.save();
+    ctx.globalAlpha = 0.4 + 0.6 * ledBlink;
+    lcircle(-0.205, -0.785, 0.016, null, C.amber, 1.2, C.amber);
+    ctx.restore();
+    lcircle(0.205, -0.785, 0.010, C.cyan, null, 0, null);
+
+    /* Shoulders */
+    lcircle(-0.27, -0.72, 0.062, 'rgba(4, 12, 20, 0.96)', C.ice, 1.6, C.cyan);
+    dotRing(X(-0.27), Y(-0.72), R * 0.048, 8, 0, 1.0, 0.60, C.cyan);
+    lcircle(0.27, -0.72, 0.062, 'rgba(4, 12, 20, 0.96)', C.ice, 1.6, C.cyan);
+    dotRing(X(0.27), Y(-0.72), R * 0.048, 8, 0, 1.0, 0.60, C.cyan);
+
+    /* Neck */
+    lrect(-0.065, -0.86, 0.065, -0.805, 'rgba(4, 12, 20, 0.96)', C.ice, 1.4, 0.014, C.cyan);
+    dotLine(X(-0.055), Y(-0.832), X(0.055), Y(-0.832), 4, 1.0, 0.40, C.cyan);
+
+    /* Head */
+    lrect(-0.17, -1.035, 0.17, -0.845, 'rgba(5, 14, 22, 0.96)', C.ice, 1.9, 0.028, C.cyan);
+    dotLine(X(-0.13), Y(-0.995), X(0.13), Y(-0.995), 5, 1.0, 0.35, C.cyan);
+
+    /* Ears */
+    lrect(-0.205, -0.975, -0.165, -0.90, 'rgba(4, 12, 20, 0.96)', C.ice, 1.4, 0.02, C.cyan);
+    lrect(0.165, -0.975, 0.205, -0.90, 'rgba(4, 12, 20, 0.96)', C.ice, 1.4, 0.02, C.cyan);
+    dotLine(X(-0.20), Y(-0.938), X(-0.17), Y(-0.938), 3, 0.9, 0.50, C.cyan);
+    dotLine(X(0.17), Y(-0.938), X(0.20), Y(-0.938), 3, 0.9, 0.50, C.cyan);
+
+    /* Eyes */
+    var eyeLook = Math.sin(t * 1.4) * 0.012;
+    for (var e = -1; e <= 1; e += 2) {
+      var exL = e * 0.075 + eyeLook;
+      var eyL = -0.948;
+      lcircle(exL, eyL, 0.040, 'rgba(3, 10, 16, 0.98)', C.ice, 1.6, C.cyan);
+      lcircle(exL, eyL, 0.026, null, C.cyan, 1.1, C.cyan);
+      var eyePulse = 0.7 + 0.3 * Math.sin(t * 4 + (e > 0 ? 1.2 : 0));
+      dot(X(exL + 0.008), Y(eyL + 0.004), R * 0.014, 0.85 * eyePulse, C.ice);
+      dot(X(exL + 0.008), Y(eyL + 0.004), R * 0.008, 0.96, C.white);
+    }
+
+    /* Mouth grille */
+    lrect(-0.085, -0.905, 0.085, -0.875, 'rgba(2, 8, 14, 0.96)', C.ice, 1.3, 0.012, C.cyan);
+    for (var mg = 0; mg < 5; mg++) {
+      var mgx = -0.065 + mg * 0.0325;
+      dotLine(X(mgx), Y(-0.900), X(mgx), Y(-0.880), 3, 0.9, 0.55, C.ice);
+    }
+
+    /* Antenna */
+    var antTopY = -1.135;
+    dotLine(X(0), Y(-1.035), X(0), Y(antTopY), 4, 1.5, 0.85, C.ice);
+    var antPulse = 0.6 + 0.4 * Math.sin(t * 4.2);
+    lcircle(0, antTopY, 0.028, 'rgba(4, 12, 20, 0.96)', C.amber, 1.5, C.amber);
+    dot(X(0), Y(antTopY), R * 0.014 * (0.85 + 0.25 * antPulse), 0.92, C.gold);
+    dot(X(0), Y(antTopY), R * 0.007, 1.0, C.white);
+
+    /* Front arm IK */
+    var shX = 0.27, shY = -0.72;
+    var exL2 = robot.ik.ex, eyL2 = robot.ik.ey;
+    var wxL2 = robot.ik.wx, wyL2 = robot.ik.wy;
+    var faL = robot.ik.forearm;
+
+    lseg(shX, shY, exL2, eyL2, R * 0.100, 'rgba(5, 14, 22, 0.95)', C.ice, C.cyan);
+    lcircle(exL2, eyL2, 0.045, 'rgba(4, 12, 20, 0.96)', C.ice, 1.5, C.cyan);
+    dotRing(X(exL2), Y(eyL2), R * 0.034, 8, 0, 1.0, 0.55, C.cyan);
+
+    lseg(exL2, eyL2, wxL2, wyL2, R * 0.084, 'rgba(5, 14, 22, 0.95)', C.ice, C.cyan);
+    lcircle(wxL2, wyL2, 0.032, 'rgba(4, 12, 20, 0.96)', C.cyan, 1.3, C.ice || C.cyan);
+
+    /* Wrist block */
+    var wbx = wxL2 + Math.cos(faL) * 0.024;
+    var wby = wyL2 + Math.sin(faL) * 0.024;
+    lrect(wbx - 0.022, wby - 0.022, wbx + 0.022, wby + 0.022, 'rgba(4, 12, 20, 0.96)', C.ice, 1.3, 0.006, C.cyan);
+
+    /* Pincer fingers */
+    var openAmt = robot.clawOpen;
+    var pincerSpread = lerp(0.05, 0.22, openAmt);
+    for (var ps = -1; ps <= 1; ps += 2) {
+      var a1 = faL + ps * pincerSpread;
+      var a2 = a1 - ps * 0.32;
+      var pBase = ptW(wxL2, wyL2);
+      var pMid = ptW(wxL2 + Math.cos(a1) * 0.072, wyL2 + Math.sin(a1) * 0.072);
+      var pTip = ptW(wxL2 + Math.cos(a2) * 0.110, wyL2 + Math.sin(a2) * 0.110);
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(pBase.x, pBase.y);
+      ctx.quadraticCurveTo(pMid.x, pMid.y, pTip.x, pTip.y);
+      ctx.strokeStyle = C.ice;
+      ctx.lineWidth = Math.max(4, R * 0.032);
+      ctx.lineCap = 'round';
+      ctx.shadowColor = C.cyan;
+      ctx.shadowBlur = 6;
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    if (robot.carrying) {
+      var cubeWorld = ptW(wxL2, wyL2);
+      var rotC = 0.05 * Math.sin(robot.stepPhase);
+      drawCube(cubeWorld.x, cubeWorld.y, L.robotCubeSize, rotC, 0.96, C.cyan, true);
+    }
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Stencil ASHRAF                                                     */
+  /* ------------------------------------------------------------------ */
+
+  function drawStencilLetter(letter, x, y, w, h, strokeW, alpha, t, index) {
+    var contours = LETTER_SHAPES[letter];
+    if (!contours) return;
+
+    ctx.save();
+    ctx.globalAlpha = 1;
+    ctx.beginPath();
+    for (var c = 0; c < contours.length; c++) {
+      var pts = contours[c];
+      for (var i = 0; i < pts.length; i++) {
+        var px = x + pts[i][0] * w;
+        var py = y + pts[i][1] * h;
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+    }
+    ctx.fillStyle = 'rgba(3, 10, 18, 0.55)';
+    ctx.fill('evenodd');
+    ctx.restore();
+
+    var pulse = alpha * (0.95 + 0.05 * Math.sin(t * 2.3 + index * 0.8));
+    ctx.save();
+    ctx.globalAlpha = pulse;
+    ctx.strokeStyle = '#f6fdff';
+    ctx.lineWidth = strokeW;
+    ctx.lineJoin = 'miter';
+    ctx.lineCap = 'square';
+    ctx.miterLimit = 4;
+    ctx.shadowColor = C.cyan;
+    ctx.shadowBlur = Math.max(8, strokeW * 3);
+
+    for (var c2 = 0; c2 < contours.length; c2++) {
+      var pts2 = contours[c2];
+      ctx.beginPath();
+      for (var j = 0; j < pts2.length; j++) {
+        var lx = x + pts2[j][0] * w;
+        var ly = y + pts2[j][1] * h;
+        if (j === 0) ctx.moveTo(lx, ly);
+        else ctx.lineTo(lx, ly);
+      }
+      ctx.closePath();
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    ctx.save();
+    ctx.globalAlpha = 0.42 * pulse;
+    ctx.strokeStyle = C.cyan;
+    ctx.lineWidth = Math.max(0.8, strokeW * 0.36);
+    ctx.lineJoin = 'miter';
+    for (var c3 = 0; c3 < contours.length; c3++) {
+      var pts3 = contours[c3];
+      ctx.beginPath();
+      for (var k = 0; k < pts3.length; k++) {
+        var hx = x + pts3[k][0] * w;
+        var hy = y + pts3[k][1] * h;
+        if (k === 0) ctx.moveTo(hx, hy);
+        else ctx.lineTo(hx, hy);
+      }
+      ctx.closePath();
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function drawAshraf(t) {
+    var word = 'ASHRAF';
+    var letterH = Math.min(H * 0.125, W * 0.068);
+    var letterW = letterH * 0.76;
+    var gap = letterH * 0.20;
+    var strokeW = Math.max(2.2, letterH * 0.038);
+    var totalW = word.length * letterW + (word.length - 1) * gap;
+
+    var maxAllowedW = W * 0.86;
+    if (totalW > maxAllowedW) {
+      var sc = maxAllowedW / totalW;
+      letterH *= sc; letterW *= sc; gap *= sc; strokeW *= sc;
+      totalW = maxAllowedW;
+    }
+
+    var startX = (W - totalW) * 0.5;
+    var startY = L.wordY;
+
+    for (var i = 0; i < word.length; i++) {
+      var lx = startX + i * (letterW + gap);
+      drawStencilLetter(word[i], lx, startY, letterW, letterH, strokeW, 0.96, t, i);
+    }
+
+    var lineY = startY + letterH + letterH * 0.22;
+    dotLine(startX, lineY, startX + totalW, lineY, 8, 1.2, 0.42, C.cyan);
+    var scanF = (t * 0.22) % 1;
+    var scanX = startX + scanF * totalW;
+    dot(scanX, lineY, 3.0, 0.24, C.cyan);
+    dot(scanX, lineY, 1.5, 0.95, C.white);
+
+    ctx.save();
+    ctx.globalAlpha = 0.58;
+    ctx.fillStyle = C.cyan;
+    ctx.font = '500 ' + Math.max(8, Math.round(letterH * 0.15)) + 'px "JetBrains Mono", monospace';
+    ctx.textAlign = 'center';
+    ctx.fillText('MARK L // ARMOR + ROBOTICS ONLINE', W * 0.5, lineY + letterH * 0.25);
+    ctx.restore();
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Telemetry HUD                                                      */
+  /* ------------------------------------------------------------------ */
+
+  function armPhaseLabel(arm) {
+    if (arm.phase < 0.30) return 'PICK APPROACH';
+    if (arm.phase < 0.72) return 'CARRY // ' + (arm.slot + 1);
+    return 'RELEASE STACK';
+  }
+
+  function robotPhaseLabel(robot) {
+    if (robot.rp < 0.06) return 'PICK BOX';
+    if (robot.rp < 0.44) return 'WALK >> CARRY';
+    if (robot.rp < 0.53) return 'PLACE STACK';
+    if (robot.rp < 0.95) return 'RETURN <<';
+    return 'SYNC PICK';
+  }
+
+  function drawTelemetry(t, arm, robot) {
+    var rulerX = W * 0.042;
+    var topY = H * 0.12;
+    var botY = H * 0.88;
+    dotLine(rulerX, topY, rulerX, botY, 10, 0.9, 0.22, C.cyan);
+    for (var i = 0; i <= 28; i++) {
+      var y = topY + (botY - topY) * (i / 28);
+      var longTick = i % 4 === 0;
+      var len = longTick ? U * 0.024 : U * 0.011;
+      dotLine(rulerX, y, rulerX + len, y, 3, 1.0, longTick ? 0.44 : 0.24, C.cyan);
+    }
+    var indY = topY + (botY - topY) * (0.5 + 0.32 * Math.sin(t * 0.7));
+    dot(rulerX + U * 0.024, indY, 3.0, 0.26, C.cyan);
+    dot(rulerX + U * 0.024, indY, 1.6, 0.94, C.ice);
+
+    var compact = W < 760;
+    var px = W * (compact ? 0.065 : 0.07);
+    var py = H * 0.125;
+    var pw = Math.min(compact ? 225 : 285, W * (compact ? 0.58 : 0.225));
+    var ph = compact ? 148 : 174;
+    var panelBottom = py + ph;
+
+    ctx.save();
+    roundRectPath(px, py, pw, ph, 4);
+    ctx.fillStyle = 'rgba(4, 18, 28, 0.26)';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(95, 228, 255, 0.32)';
+    ctx.lineWidth = 1;
+    ctx.stroke();
+    drawBracket(px, py, 10, 0, C.cyan, 0.65);
+    drawBracket(px + pw, py, 10, 1, C.cyan, 0.65);
+    drawBracket(px, py + ph, 10, 3, C.cyan, 0.65);
+    drawBracket(px + pw, py + ph, 10, 2, C.cyan, 0.65);
+    ctx.restore();
+
+    var blink = 0.55 + 0.45 * Math.sin(t * 4);
+    dot(px + 12, py + 15, 2.4, blink, C.gold);
+    ctx.save();
+    ctx.globalAlpha = 0.80;
+    ctx.fillStyle = C.ice;
+    ctx.font = '500 ' + (compact ? 10 : 11) + 'px "JetBrains Mono", monospace';
+    ctx.fillText('A.S.H. ', px + 22, py + 19);
+    ctx.restore();
+
+    dotLine(px + 10, py + 26, px + pw - 10, py + 26, 8, 1.0, 0.24, C.cyan);
+
+    var spd = 618.98 + Math.sin(t * 2.4) * 1.35;
+    var curSpd = 614.92 + Math.cos(t * 3.1) * 0.85;
+    var reactor = 98.2 + Math.sin(t * 1.9) * 0.9;
+    var lines = [
+      'ENTRY SET SPEED : ' + spd.toFixed(2) + ' KM/H',
+      'CURRENT SPEED   : ' + curSpd.toFixed(2) + ' KM/H',
+      'ENTRY POINT TIME: 00:00:00:07',
+      'DISTANCE        : 158.16M',
+      'REACTOR OUTPUT  : ' + reactor.toFixed(1) + '%',
+      'ARM CYCLE       : ' + armPhaseLabel(arm),
+      'ROBOT LINK      : ' + robotPhaseLabel(robot)
+    ];
+    if (compact) lines = lines.slice(0, 6);
+
+    ctx.save();
+    ctx.font = '400 ' + (compact ? 9.2 : 10.3) + 'px "JetBrains Mono", monospace';
+    for (var li = 0; li < lines.length; li++) {
+      ctx.fillStyle = li < 2 ? 'rgba(232, 251, 255, 0.90)' : 'rgba(95, 228, 255, 0.68)';
+      ctx.fillText(lines[li], px + 12, py + 45 + li * (compact ? 17 : 18.5));
+    }
+    ctx.restore();
+
+    var scanX = px + 12 + ((t * 0.35) % 1) * (pw - 24);
+    dotLine(px + 12, py + ph - 11, px + pw - 12, py + ph - 11, 6, 0.8, 0.18, C.cyan);
+    dot(scanX, py + ph - 11, 1.9, 0.85, C.cyan);
+
+    /* DANGER card */
+    var wx = px;
+    var wy = panelBottom + 16;
+    var ww = Math.min(210, pw);
+    var wh = 46;
+    ctx.save();
+    roundRectPath(wx, wy, ww, wh, 4);
+    ctx.fillStyle = 'rgba(42, 28, 6, 0.28)';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(255, 209, 102, 0.44)';
+    ctx.lineWidth = 1;
+    ctx.stroke();
+
+    var triX = wx + 21, triY = wy + 23;
+    ctx.beginPath();
+    ctx.moveTo(triX, triY - 9.5);
+    ctx.lineTo(triX + 9.5, triY + 7.5);
+    ctx.lineTo(triX - 9.5, triY + 7.5);
+    ctx.closePath();
+    ctx.strokeStyle = C.amber;
+    ctx.lineWidth = 1.6;
+    ctx.stroke();
+    ctx.fillStyle = C.amber;
+    ctx.font = '600 11px "JetBrains Mono", monospace';
+    ctx.fillText('!', triX - 2, triY + 4.5);
+
+    ctx.fillStyle = 'rgba(255, 224, 150, 0.86)';
+    ctx.font = '500 10.4px "JetBrains Mono", monospace';
+    ctx.fillText('DANGER // OVERDRIVE', wx + 40, wy + 21);
+    ctx.fillStyle = 'rgba(255, 180, 90, 0.60)';
+    ctx.font = '400 9.4px "JetBrains Mono", monospace';
+    ctx.fillText('ARC STABILIZER 87%', wx + 40, wy + 35);
+    ctx.restore();
+
+    /* MACH + VITALS */
+    if (W > 740) {
+      var pillX = W * 0.875;
+      var pillY = H * 0.055;
+      ctx.save();
+      roundRectPath(pillX, pillY, 84, 22, 11);
+      ctx.fillStyle = 'rgba(8, 24, 34, 0.30)';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(95, 228, 255, 0.36)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+      ctx.fillStyle = 'rgba(232, 251, 255, 0.78)';
+      ctx.font = '500 10px "JetBrains Mono", monospace';
+      ctx.fillText('MACH 2.15', pillX + 11, pillY + 15);
+      ctx.restore();
+
+      var vx = W * 0.925;
+      var vy = H * 0.135;
+      var vr = Math.min(W, H) * 0.064;
+      dotRing(vx, vy, vr, 32, t * 0.25, 1.1, 0.32, C.cyan);
+      dotRing(vx, vy, vr * 0.78, 22, -t * 0.4, 1.0, 0.26, C.cyan);
+
+      ctx.save();
+      ctx.strokeStyle = C.ice;
+      ctx.globalAlpha = 0.44;
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(vx, vy - vr * 0.46);
+      ctx.lineTo(vx + vr * 0.46, vy + vr * 0.34);
+      ctx.lineTo(vx - vr * 0.46, vy + vr * 0.34);
+      ctx.closePath();
+      ctx.stroke();
+      ctx.restore();
+
+      var hx = vx - vr * 1.18;
+      var hy = vy;
+      dot(hx, hy - vr * 0.34, 2.0, 0.62, C.cyan);
+      dotLine(hx, hy - vr * 0.24, hx, hy + vr * 0.18, 4, 1.2, 0.52, C.cyan);
+      dotLine(hx - vr * 0.20, hy - vr * 0.14, hx + vr * 0.20, hy - vr * 0.14, 4, 1.0, 0.42, C.cyan);
+      dotLine(hx - vr * 0.20, hy - vr * 0.14, hx - vr * 0.28, hy + vr * 0.12, 4, 1.0, 0.38, C.cyan);
+      dotLine(hx + vr * 0.20, hy - vr * 0.14, hx + vr * 0.28, hy + vr * 0.12, 4, 1.0, 0.38, C.cyan);
+      dotLine(hx - vr * 0.08, hy + vr * 0.18, hx - vr * 0.16, hy + vr * 0.48, 4, 1.0, 0.38, C.cyan);
+      dotLine(hx + vr * 0.08, hy + vr * 0.18, hx + vr * 0.16, hy + vr * 0.48, 4, 1.0, 0.38, C.cyan);
+
+      ctx.save();
+      ctx.fillStyle = 'rgba(232, 251, 255, 0.55)';
+      ctx.font = '400 9px "JetBrains Mono", monospace';
+      ctx.fillText('VITALS // 98.6%', vx - vr * 0.55, vy + vr * 1.24);
+      ctx.restore();
+    }
+
+    /* Hexagons */
+    for (var hIdx = 0; hIdx < hexList.length; hIdx++) {
+      var hspec = hexList[hIdx];
+      var hcx = hspec.nx * W;
+      var hcy = hspec.ny * H;
+      var hr = hspec.r * (0.85 + 0.15 * Math.sin(t * 2 + hIdx));
+      ctx.save();
+      hexPath(hcx, hcy, hr);
+      ctx.fillStyle = 'rgba(40, 180, 220, 0.05)';
+      ctx.fill();
+      ctx.strokeStyle = C.cyan;
+      ctx.globalAlpha = hspec.a * (0.7 + 0.3 * Math.sin(t * 1.7 + hIdx));
+      ctx.lineWidth = 1.1;
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    /* Bottom waveform */
+    if (W > 780) {
+      var gx = W * 0.34;
+      var gy = H * 0.945;
+      var gw = W * 0.32;
+      var gh = 44;
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(gx, gy);
+      for (var s = 0; s <= 40; s++) {
+        var f = s / 40;
+        var amp = Math.sin(f * Math.PI) * (12 + 8 * Math.sin(t * 2.2 + f * 9));
+        ctx.lineTo(gx + f * gw, gy - amp * 0.65 - 3);
+      }
+      ctx.lineTo(gx + gw, gy);
+      ctx.closePath();
+      var gGrad = ctx.createLinearGradient(gx, gy - gh, gx, gy);
+      gGrad.addColorStop(0, 'rgba(95, 228, 255, 0.26)');
+      gGrad.addColorStop(1, 'rgba(95, 228, 255, 0.01)');
+      ctx.fillStyle = gGrad;
+      ctx.fill();
+      ctx.strokeStyle = C.cyan;
+      ctx.globalAlpha = 0.48;
+      ctx.lineWidth = 1.1;
+      ctx.stroke();
+      ctx.restore();
+
+      for (var b = 0; b < 22; b++) {
+        var bx = gx + (b / 21) * gw;
+        var bh = 5 + 12 * Math.abs(Math.sin(t * 3 + b * 0.7));
+        dotLine(bx, gy - bh, bx, gy, 4, 1.0, 0.28, C.cyan);
+      }
+      dotLine(gx, gy, gx + gw, gy, 8, 1.0, 0.18, C.cyan);
+    }
+
+    var brR = L.coreR * 1.88;
+    drawBracket(L.coreX - brR, L.coreY - brR, 15, 0, C.cyan, 0.40);
+    drawBracket(L.coreX + brR, L.coreY - brR, 15, 1, C.cyan, 0.40);
+    drawBracket(L.coreX - brR, L.coreY + brR, 15, 3, C.cyan, 0.40);
+    drawBracket(L.coreX + brR, L.coreY + brR, 15, 2, C.cyan, 0.40);
+
+    var scanY = H * 0.14 + ((t * 0.06) % 1) * H * 0.74;
+    dotLine(W * 0.03, scanY, W * 0.97, scanY, 26, 0.8, 0.08, C.cyan);
+  }
+
+  function drawDiagnostics() {
+    var ok = diag.ok && diag.errors === 0;
+    var x = W - 14;
+    var y = H - 14;
+    ctx.save();
+    ctx.textAlign = 'right';
+    ctx.font = '500 ' + Math.max(8, Math.min(10, W * 0.0085)) + 'px "JetBrains Mono", monospace';
+    var label = ok
+      ? 'SYS // MOTION VALID (' + diag.passes + 'x' + diag.tested + ')'
+      : 'SYS // MOTION ERR ' + diag.errors;
+    ctx.fillStyle = ok ? 'rgba(120, 245, 220, 0.70)' : 'rgba(255, 110, 90, 0.85)';
+    ctx.fillText(label, x, y);
+    var tw = ctx.measureText(label).width;
+    ctx.fillStyle = ok ? C.cyan : C.red;
+    ctx.globalAlpha = 0.75;
+    ctx.beginPath();
+    ctx.arc(x - tw - 8, y - 3.5, 2.2, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  /* ------------------------------------------------------------------ */
+  /*  Resize & render loop                                               */
+  /* ------------------------------------------------------------------ */
+
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth || document.documentElement.clientWidth || 1280;
+    H = window.innerHeight || document.documentElement.clientHeight || 720;
+
+    canvas.width = Math.max(1, Math.floor(W * DPR));
+    canvas.height = Math.max(1, Math.floor(H * DPR));
+    canvas.style.width = W + 'px';
+    canvas.style.height = H + 'px';
+
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    U = Math.min(W, H);
+
+    buildLayout();
+    buildGeometry();
+    runSelfValidation();
+  }
+
+  window.addEventListener('resize', resize, { passive: true });
+
+  var lastNow = 0;
+  var elapsed = 0;
+
+  function render(t) {
+    ctx.clearRect(0, 0, W, H);
+
+    var arm = computeArmState(t);
+    var robot = computeRobotState(t);
+
+    drawBackground(t);
+    drawCore(t);
+    drawRibbons(t);
+
+    drawConveyor(t, arm);
+    drawPallet(t, arm);
+    drawRoboticArm(t, arm);
+
+    drawPadWorld(
+      L.padLeftX, L.robotGroundY, L.robotH,
+      robot.leftPadVisible ? 1 : 0,
+      true, robot.rp, 0, robot.leftPadScale
+    );
+    drawPadWorld(
+      L.padRightX, L.robotGroundY, L.robotH,
+      robot.rightPadTotal,
+      false, robot.rp, robot.dropSettle, 1
+    );
+    drawRetroRobot(t, robot);
+
+    drawAshraf(t);
+    drawTelemetry(t, arm, robot);
+    drawDiagnostics();
+  }
+
+  function frame(now) {
+    if (!lastNow) lastNow = now;
+    var dt = (now - lastNow) / 1000;
+    if (dt > 0.05) dt = 0.05;
+    if (dt < 0) dt = 0;
+    lastNow = now;
+
+    elapsed += dt * speed;
+    render(elapsed);
+    requestAnimationFrame(frame);
+  }
+
+  resize();
+  requestAnimationFrame(frame);
+})();
+</script>
+<script src="js/main.js" defer onerror="document.documentElement.classList.add('no-js-file')"></script>
+<script>
+(() => {
+  const label = document.getElementById('typedRole');
+  const titles = label.dataset.typedItems.split(', ');
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let timer;
+  function start() {
+    clearTimeout(timer);
+    let index = 0, length = titles[0].length;
+    label.textContent = titles[0];
+    if (motion.matches) return;
+    function erase() {
+      label.textContent = titles[index].slice(0, --length);
+      if (length > 0) timer = setTimeout(erase, 32);
+      else {
+        index = (index + 1) % titles.length;
+        timer = setTimeout(type, 180);
+      }
+    }
+    function type() {
+      label.textContent = titles[index].slice(0, ++length);
+      timer = length === titles[index].length ? setTimeout(erase, 2200) : setTimeout(type, 65);
+    }
+    timer = setTimeout(erase, 2200);
+  }
+  start();
+  motion.addEventListener?.('change', start);
+})();
+</script>
 </body>
 </html>
